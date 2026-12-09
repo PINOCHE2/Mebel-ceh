@@ -1,0 +1,57 @@
+@startuml Последовательность_заказ
+skinparam backgroundColor #FFFFFF
+skinparam shadowing false
+skinparam defaultFontName "Segoe UI"
+skinparam defaultFontSize 12
+skinparam ArrowColor #7A5230
+skinparam sequence {
+  ArrowColor #7A5230
+  LifeLineBorderColor #7A5230
+  ParticipantBackgroundColor #FFF8E7
+  ParticipantBorderColor #7A5230
+  ActorBackgroundColor #E8D5B5
+  ActorBorderColor #7A5230
+}
+
+title Создание заказа
+
+actor "Менеджер" as user
+participant "OrdersPage" as page
+participant "OrderEditWindow" as dlg
+participant "AppDbContext" as db
+database "PostgreSQL" as pg
+
+user -> page : «Новый заказ»
+page -> dlg : Open()
+dlg -> db : клиенты, мастера,\nизделия
+db -> pg : SELECT ...
+pg --> db : списки
+db --> dlg : данные для формы
+user -> dlg : шапка + позиции
+user -> dlg : «Сохранить»
+
+dlg -> db : BeginTransaction()
+dlg -> db : Add(order)
+db -> pg : INSERT orders\nRETURNING order_id
+pg --> db : order_id
+
+loop по позициям
+  dlg -> db : Add(order_item)
+  db -> pg : INSERT order_items
+  note right of pg : сумма позиции =\nquantity * unit_price
+end
+
+dlg -> db : SaveChanges()
+dlg -> db : Commit()
+dlg -> pg : SELECT v_order_summary
+pg --> dlg : сумма, оплата, долг
+dlg --> page : сохранено
+page -> page : обновить список
+
+note right of dlg
+  Номер заказа: 2026-NNNN.
+  Статус при создании — new.
+  При ошибке — Rollback, заказ не создаётся.
+end note
+
+@enduml

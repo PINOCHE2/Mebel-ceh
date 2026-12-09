@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<XMI verified="false" xmi.version="1.2" timestamp="2026-12-07T12:00:00" xmlns:UML="http://schema.omg.org/spec/UML/1.3">
+ <XMI.header>
+  <XMI.documentation>
+   <XMI.exporter>umbrello uml modeller http://umbrello.kde.org</XMI.exporter>
+   <XMI.exporterVersion>2.35.0</XMI.exporterVersion>
+   <XMI.exporterEncoding>UnicodeUTF8</XMI.exporterEncoding>
+  </XMI.documentation>
+  <XMI.metamodel xmi.version="1.3" href="UML.xml" xmi.name="UML"/>
+ </XMI.header>
+ <XMI.content>
+  <UML:Model isSpecification="false" isAbstract="false" isLeaf="false" xmi.id="m1" isRoot="false" name="UML Model">
+   <UML:Namespace.ownedElement>
+    <UML:Stereotype visibility="public" isSpecification="false" namespace="m1" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="folder" name="folder"/>
+    <UML:Stereotype visibility="public" isSpecification="false" namespace="m1" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="datatype" name="datatype"/>
+    <UML:Model stereotype="folder" visibility="public" isSpecification="false" namespace="m1" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="Logical_View" name="Logical View">
+     <UML:Namespace.ownedElement>
+      <UML:Object visibility="public" isSpecification="false" namespace="Logical_View" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="obj_user" name="Менеджер"/>
+      <UML:Object visibility="public" isSpecification="false" namespace="Logical_View" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="obj_page" name="OrdersPage"/>
+      <UML:Object visibility="public" isSpecification="false" namespace="Logical_View" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="obj_dlg" name="OrderEditWindow"/>
+      <UML:Object visibility="public" isSpecification="false" namespace="Logical_View" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="obj_db" name="AppDbContext"/>
+      <UML:Object visibility="public" isSpecification="false" namespace="Logical_View" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="obj_pg" name="PostgreSQL"/>
+     </UML:Namespace.ownedElement>
+     <XMI.extension xmi.extender="umbrello">
+      <diagrams>
+       <diagram showopsig="1" linecolor="#7a5230" snapx="25" showattribassocs="1" snapy="25" linewidth="1" showattsig="1" textcolor="#000000" isopen="1" showpackage="1" showpubliconly="0" showstereotype="0" name="Создание заказа" font="Sans Serif,9,-1,0,50,0,0,0,0,0" canvasheight="1000" canvaswidth="1400" localid="-1" snapcsgrid="0" showgrid="1" showops="1" griddotcolor="#d3d3d3" backgroundcolor="#ffffff" usefillcolor="1" fillcolor="#fff8e7" zoom="100" xmi.id="dgm_seq_order" documentation="Последовательность создания заказа" showscope="1" snapgrid="1" showatts="1" type="3">
+        <widgets>
+         <objectwidget linecolor="#7a5230" usesdiagramfillcolor="0" linewidth="1" textcolor="#000000" usesdiagramusefillcolor="0" x="40" decon="0" showstereotype="0" y="20" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="lw_user" width="70" isinstance="0" multipleinstance="0" usefillcolor="1" fillcolor="#e8d5b5" xmi.id="obj_user" height="70" drawasactor="1"/>
+         <objectwidget linecolor="#7a5230" usesdiagramfillcolor="0" linewidth="1" textcolor="#000000" usesdiagramusefillcolor="0" x="230" decon="0" showstereotype="0" y="20" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="lw_page" width="140" isinstance="0" multipleinstance="0" usefillcolor="1" fillcolor="#fff8e7" xmi.id="obj_page" height="40" drawasactor="0"/>
+         <objectwidget linecolor="#7a5230" usesdiagramfillcolor="0" linewidth="1" textcolor="#000000" usesdiagramusefillcolor="0" x="450" decon="0" showstereotype="0" y="20" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="lw_dlg" width="160" isinstance="0" multipleinstance="0" usefillcolor="1" fillcolor="#fff8e7" xmi.id="obj_dlg" height="40" drawasactor="0"/>
+         <objectwidget linecolor="#7a5230" usesdiagramfillcolor="0" linewidth="1" textcolor="#000000" usesdiagramusefillcolor="0" x="700" decon="0" showstereotype="0" y="20" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="lw_db" width="140" isinstance="0" multipleinstance="0" usefillcolor="1" fillcolor="#fff8e7" xmi.id="obj_db" height="40" drawasactor="0"/>
+         <objectwidget linecolor="#7a5230" usesdiagramfillcolor="0" linewidth="1" textcolor="#000000" usesdiagramusefillcolor="0" x="920" decon="0" showstereotype="0" y="20" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="lw_pg" width="140" isinstance="0" multipleinstance="0" usefillcolor="1" fillcolor="#e8f0e3" xmi.id="obj_pg" height="40" drawasactor="0"/>
+         <notewidget width="300" showstereotype="0" x="1060" noteType="0" usesdiagramusefillcolor="0" y="590" usesdiagramfillcolor="0" isinstance="0" fillcolor="#fff4d6" height="90" linecolor="#c9a227" xmi.id="note_loop" textcolor="#000000" usefillcolor="1" linewidth="1" font="Sans Serif,9,-1,0,50,0,0,0,0,0" text="loop по позициям:&#10;сумма позиции = quantity * unit_price"/>
+         <notewidget width="300" showstereotype="0" x="1060" noteType="0" usesdiagramusefillcolor="0" y="760" usesdiagramfillcolor="0" isinstance="0" fillcolor="#fff4d6" height="130" linecolor="#c9a227" xmi.id="note_dlg" textcolor="#000000" usefillcolor="1" linewidth="1" font="Sans Serif,9,-1,0,50,0,0,0,0,0" text="Номер заказа: 2026-NNNN.&#10;Статус при создании — new.&#10;При ошибке — Rollback,&#10;заказ не создаётся."/>
+        </widgets>
+        <messages>
+         <messagewidget xmi.id="msg1" x="75" y="100" width="225" height="20" linecolor="#7a5230" linewidth="1" fillcolor="none" usefillcolor="0" textcolor="#000000" font="Sans Serif,9,-1,5,50,0,0,0,0,0" isinstance="0" showstereotype="0" widgetaid="lw_user" widgetbid="lw_page" operation="«Новый заказ»" sequencemessagetype="1000" textid="ft_msg1">
+          <linepath>
+           <startpoint startx="75" starty="100"/>
+           <endpoint endx="300" endy="100"/>
+          </linepath>
+          <floatingtext linecolor="none" usesdiagramfillcolor="1" linewidth="none" textcolor="#000000" usesdiagramusefillcolor="1" x="85" y="80" text="«Новый заказ»" font="Sans Serif,9,-1,5,50,0,0,0,0,0" pretext="" role="704" width="100" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="ft_msg1" height="20"/>
+         </messagewidget>
+         <messagewidget xmi.id="msg2" x="300" y="140" width="230" height="20" linecolor="#7a5230" linewidth="1" fillcolor="none" usefillcolor="0" textcolor="#000000" font="Sans Serif,9,-1,5,50,0,0,0,0,0" isinstance="0" showstereotype="0" widgetaid="lw_page" widgetbid="lw_dlg" operation="Open()" sequencemessagetype="1000" textid="ft_msg2">
+          <linepath>
+           <startpoint startx="300" starty="140"/>
+           <endpoint endx="530" endy="140"/>
+          </linepath>
+          <floatingtext linecolor="none" usesdiagramfillcolor="1" linewidth="none" textcolor="#000000" usesdiagramusefillcolor="1" x="310" y="120" text="Open()" font="Sans Serif,9,-1,5,50,0,0,0,0,0" pretext="" role="704" width="50" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="ft_msg2" height="20"/>
+         </messagewidget>
+         <messagewidget xmi.id="msg3" x="530" y="180" width="240" height="20" linecolor="#7a5230" linewidth="1" fillcolor="none" usefillcolor="0" textcolor="#000000" font="Sans Serif,9,-1,5,50,0,0,0,0,0" isinstance="0" showstereotype="0" widgetaid="lw_dlg" widgetbid="lw_db" operation="клиенты, мастера, изделия" sequencemessagetype="1000" textid="ft_msg3">
+          <linepath>
+           <startpoint startx="530" starty="180"/>
+           <endpoint endx="770" endy="180"/>
+          </linepath>
+          <floatingtext linecolor="none" usesdiagramfillcolor="1" linewidth="none" textcolor="#000000" usesdiagramusefillcolor="1" x="540" y="160" text="клиенты, мастера, изделия" font="Sans Serif,9,-1,5,50,0,0,0,0,0" pretext="" role="704" width="160" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="ft_msg3" height="20"/>
+         </messagewidget>
+         <messagewidget xmi.id="msg4" x="770" y="220" width="220" height="20" linecolor="#7a5230" linewidth="1" fillcolor="none" usefillcolor="0" textcolor="#000000" font="Sans Serif,9,-1,5,50,0,0,0,0,0" isinstance="0" showstereotype="0" widgetaid="lw_db" widgetbid="lw_pg" operation="SELECT ..." sequencemessagetype="1000" textid="ft_msg4">
+          <linepath>
+           <startpoint startx="770" starty="220"/>
+           <endpoint endx="990" endy="220"/>
+          </linepath>
+          <floatingtext linecolor="none" usesdiagramfillcolor="1" linewidth="none" textcolor="#000000" usesdiagramusefillcolor="1" x="780" y="200" text="SELECT ..." font="Sans Serif,9,-1,5,50,0,0,0,0,0" pretext="" role="704" width="70" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="ft_msg4" height="20"/>
+         </messagewidget>
+         <messagewidget xmi.id="msg5" x="770" y="260" width="220" height="8" linecolor="#7a5230" linewidth="1" fillcolor="none" usefillcolor="0" textcolor="#000000" font="Sans Serif,9,-1,5,50,0,0,0,0,0" isinstance="0" showstereotype="0" widgetaid="lw_pg" widgetbid="lw_db" operation="списки" sequencemessagetype="1001" textid="ft_msg5">
+          <linepath>
+           <startpoint startx="990" starty="260"/>
+           <endpoint endx="770" endy="260"/>
+          </linepath>
+          <floatingtext linecolor="none" usesdiagramfillcolor="1" linewidth="none" textcolor="#000000" usesdiagramusefillcolor="1" x="780" y="240" text="списки" font="Sans Serif,9,-1,5,50,0,0,0,0,0" pretext="" role="704" width="50" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="ft_msg5" height="20"/>
+         </messagewidget>
+         <messagewidget xmi.id="msg6" x="530" y="300" width="240" height="8" linecolor="#7a5230" linewidth="1" fillcolor="none" usefillcolor="0" textcolor="#000000" font="Sans Serif,9,-1,5,50,0,0,0,0,0" isinstance="0" showstereotype="0" widgetaid="lw_db" widgetbid="lw_dlg" operation="данные для формы" sequencemessagetype="1001" textid="ft_msg6">
+          <linepath>
+           <startpoint startx="770" starty="300"/>
+           <endpoint endx="530" endy="300"/>
+          </linepath>
+          <floatingtext linecolor="none" usesdiagramfillcolor="1" linewidth="none" textcolor="#000000" usesdiagramusefillcolor="1" x="540" y="280" text="данные для формы" font="Sans Serif,9,-1,5,50,0,0,0,0,0" pretext="" role="704" width="120" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="ft_msg6" height="20"/>
+         </messagewidget>
+         <messagewidget xmi.id="msg7" x="75" y="350" width="455" height="20" linecolor="#7a5230" linewidth="1" fillcolor="none" usefillcolor="0" textcolor="#000000" font="Sans Serif,9,-1,5,50,0,0,0,0,0" isinstance="0" showstereotype="0" widgetaid="lw_user" widgetbid="lw_dlg" operation="шапка + позиции" sequencemessagetype="1000" textid="ft_msg7">
+          <linepath>
+           <startpoint startx="75" starty="350"/>
+           <endpoint endx="530" endy="350"/>
+          </linepath>
+          <floatingtext linecolor="none" usesdiagramfillcolor="1" linewidth="none" textcolor="#000000" usesdiagramusefillcolor="1" x="85" y="330" text="шапка + позиции" font="Sans Serif,9,-1,5,50,0,0,0,0,0" pretext="" role="704" width="110" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="ft_msg7" height="20"/>
+         </messagewidget>
+         <messagewidget xmi.id="msg8" x="75" y="390" width="455" height="20" linecolor="#7a5230" linewidth="1" fillcolor="none" usefillcolor="0" textcolor="#000000" font="Sans Serif,9,-1,5,50,0,0,0,0,0" isinstance="0" showstereotype="0" widgetaid="lw_user" widgetbid="lw_dlg" operation="«Сохранить»" sequencemessagetype="1000" textid="ft_msg8">
+          <linepath>
+           <startpoint startx="75" starty="390"/>
+           <endpoint endx="530" endy="390"/>
+          </linepath>
+          <floatingtext linecolor="none" usesdiagramfillcolor="1" linewidth="none" textcolor="#000000" usesdiagramusefillcolor="1" x="85" y="370" text="«Сохранить»" font="Sans Serif,9,-1,5,50,0,0,0,0,0" pretext="" role="704" width="80" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="ft_msg8" height="20"/>
+         </messagewidget>
+         <messagewidget xmi.id="msg9" x="530" y="430" width="240" height="20" linecolor="#7a5230" linewidth="1" fillcolor="none" usefillcolor="0" textcolor="#000000" font="Sans Serif,9,-1,5,50,0,0,0,0,0" isinstance="0" showstereotype="0" widgetaid="lw_dlg" widgetbid="lw_db" operation="BeginTransaction()" sequencemessagetype="1000" textid="ft_msg9">
+          <linepath>
+           <startpoint startx="530" starty="430"/>
+           <endpoint endx="770" endy="430"/>
+          </linepath>
+          <floatingtext linecolor="none" usesdiagramfillcolor="1" linewidth="none" textcolor="#000000" usesdiagramusefillcolor="1" x="540" y="410" text="BeginTransaction()" font="Sans Serif,9,-1,5,50,0,0,0,0,0" pretext="" role="704" width="120" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="ft_msg9" height="20"/>
+         </messagewidget>
+         <messagewidget xmi.id="msg10" x="530" y="470" width="240" height="20" linecolor="#7a5230" linewidth="1" fillcolor="none" usefillcolor="0" textcolor="#000000" font="Sans Serif,9,-1,5,50,0,0,0,0,0" isinstance="0" showstereotype="0" widgetaid="lw_dlg" widgetbid="lw_db" operation="Add(order)" sequencemessagetype="1000" textid="ft_msg10">
+          <linepath>
+           <startpoint startx="530" starty="470"/>
+           <endpoint endx="770" endy="470"/>
+          </linepath>
+          <floatingtext linecolor="none" usesdiagramfillcolor="1" linewidth="none" textcolor="#000000" usesdiagramusefillcolor="1" x="540" y="450" text="Add(order)" font="Sans Serif,9,-1,5,50,0,0,0,0,0" pretext="" role="704" width="70" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="ft_msg10" height="20"/>
+         </messagewidget>
+         <messagewidget xmi.id="msg11" x="770" y="510" width="220" height="20" linecolor="#7a5230" linewidth="1" fillcolor="none" usefillcolor="0" textcolor="#000000" font="Sans Serif,9,-1,5,50,0,0,0,0,0" isinstance="0" showstereotype="0" widgetaid="lw_db" widgetbid="lw_pg" operation="INSERT orders RETURNING order_id" sequencemessagetype="1000" textid="ft_msg11">
+          <linepath>
+           <startpoint startx="770" starty="510"/>
+           <endpoint endx="990" endy="510"/>
+          </linepath>
+          <floatingtext linecolor="none" usesdiagramfillcolor="1" linewidth="none" textcolor="#000000" usesdiagramusefillcolor="1" x="780" y="490" text="INSERT orders RETURNING order_id" font="Sans Serif,9,-1,5,50,0,0,0,0,0" pretext="" role="704" width="210" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="ft_msg11" height="20"/>
+         </messagewidget>
+         <messagewidget xmi.id="msg12" x="770" y="550" width="220" height="8" linecolor="#7a5230" linewidth="1" fillcolor="none" usefillcolor="0" textcolor="#000000" font="Sans Serif,9,-1,5,50,0,0,0,0,0" isinstance="0" showstereotype="0" widgetaid="lw_pg" widgetbid="lw_db" operation="order_id" sequencemessagetype="1001" textid="ft_msg12">
+          <linepath>
+           <startpoint startx="990" starty="550"/>
+           <endpoint endx="770" endy="550"/>
+          </linepath>
+          <floatingtext linecolor="none" usesdiagramfillcolor="1" linewidth="none" textcolor="#000000" usesdiagramusefillcolor="1" x="780" y="530" text="order_id" font="Sans Serif,9,-1,5,50,0,0,0,0,0" pretext="" role="704" width="55" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="ft_msg12" height="20"/>
+         </messagewidget>
+         <messagewidget xmi.id="msg13" x="530" y="610" width="240" height="20" linecolor="#7a5230" linewidth="1" fillcolor="none" usefillcolor="0" textcolor="#000000" font="Sans Serif,9,-1,5,50,0,0,0,0,0" isinstance="0" showstereotype="0" widgetaid="lw_dlg" widgetbid="lw_db" operation="Add(order_item)" sequencemessagetype="1000" textid="ft_msg13">
+          <linepath>
+           <startpoint startx="530" starty="610"/>
+           <endpoint endx="770" endy="610"/>
+          </linepath>
+          <floatingtext linecolor="none" usesdiagramfillcolor="1" linewidth="none" textcolor="#000000" usesdiagramusefillcolor="1" x="540" y="590" text="Add(order_item)" font="Sans Serif,9,-1,5,50,0,0,0,0,0" pretext="" role="704" width="95" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="ft_msg13" height="20"/>
+         </messagewidget>
+         <messagewidget xmi.id="msg14" x="770" y="650" width="220" height="20" linecolor="#7a5230" linewidth="1" fillcolor="none" usefillcolor="0" textcolor="#000000" font="Sans Serif,9,-1,5,50,0,0,0,0,0" isinstance="0" showstereotype="0" widgetaid="lw_db" widgetbid="lw_pg" operation="INSERT order_items" sequencemessagetype="1000" textid="ft_msg14">
+          <linepath>
+           <startpoint startx="770" starty="650"/>
+           <endpoint endx="990" endy="650"/>
+          </linepath>
+          <floatingtext linecolor="none" usesdiagramfillcolor="1" linewidth="none" textcolor="#000000" usesdiagramusefillcolor="1" x="780" y="630" text="INSERT order_items" font="Sans Serif,9,-1,5,50,0,0,0,0,0" pretext="" role="704" width="130" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="ft_msg14" height="20"/>
+         </messagewidget>
+         <messagewidget xmi.id="msg15" x="530" y="700" width="240" height="20" linecolor="#7a5230" linewidth="1" fillcolor="none" usefillcolor="0" textcolor="#000000" font="Sans Serif,9,-1,5,50,0,0,0,0,0" isinstance="0" showstereotype="0" widgetaid="lw_dlg" widgetbid="lw_db" operation="SaveChanges()" sequencemessagetype="1000" textid="ft_msg15">
+          <linepath>
+           <startpoint startx="530" starty="700"/>
+           <endpoint endx="770" endy="700"/>
+          </linepath>
+          <floatingtext linecolor="none" usesdiagramfillcolor="1" linewidth="none" textcolor="#000000" usesdiagramusefillcolor="1" x="540" y="680" text="SaveChanges()" font="Sans Serif,9,-1,5,50,0,0,0,0,0" pretext="" role="704" width="90" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="ft_msg15" height="20"/>
+         </messagewidget>
+         <messagewidget xmi.id="msg16" x="530" y="740" width="240" height="20" linecolor="#7a5230" linewidth="1" fillcolor="none" usefillcolor="0" textcolor="#000000" font="Sans Serif,9,-1,5,50,0,0,0,0,0" isinstance="0" showstereotype="0" widgetaid="lw_dlg" widgetbid="lw_db" operation="Commit()" sequencemessagetype="1000" textid="ft_msg16">
+          <linepath>
+           <startpoint startx="530" starty="740"/>
+           <endpoint endx="770" endy="740"/>
+          </linepath>
+          <floatingtext linecolor="none" usesdiagramfillcolor="1" linewidth="none" textcolor="#000000" usesdiagramusefillcolor="1" x="540" y="720" text="Commit()" font="Sans Serif,9,-1,5,50,0,0,0,0,0" pretext="" role="704" width="60" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="ft_msg16" height="20"/>
+         </messagewidget>
+         <messagewidget xmi.id="msg17" x="530" y="780" width="460" height="20" linecolor="#7a5230" linewidth="1" fillcolor="none" usefillcolor="0" textcolor="#000000" font="Sans Serif,9,-1,5,50,0,0,0,0,0" isinstance="0" showstereotype="0" widgetaid="lw_dlg" widgetbid="lw_pg" operation="SELECT v_order_summary" sequencemessagetype="1000" textid="ft_msg17">
+          <linepath>
+           <startpoint startx="530" starty="780"/>
+           <endpoint endx="990" endy="780"/>
+          </linepath>
+          <floatingtext linecolor="none" usesdiagramfillcolor="1" linewidth="none" textcolor="#000000" usesdiagramusefillcolor="1" x="540" y="760" text="SELECT v_order_summary" font="Sans Serif,9,-1,5,50,0,0,0,0,0" pretext="" role="704" width="160" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="ft_msg17" height="20"/>
+         </messagewidget>
+         <messagewidget xmi.id="msg18" x="530" y="820" width="460" height="8" linecolor="#7a5230" linewidth="1" fillcolor="none" usefillcolor="0" textcolor="#000000" font="Sans Serif,9,-1,5,50,0,0,0,0,0" isinstance="0" showstereotype="0" widgetaid="lw_pg" widgetbid="lw_dlg" operation="сумма, оплата, долг" sequencemessagetype="1001" textid="ft_msg18">
+          <linepath>
+           <startpoint startx="990" starty="820"/>
+           <endpoint endx="530" endy="820"/>
+          </linepath>
+          <floatingtext linecolor="none" usesdiagramfillcolor="1" linewidth="none" textcolor="#000000" usesdiagramusefillcolor="1" x="540" y="800" text="сумма, оплата, долг" font="Sans Serif,9,-1,5,50,0,0,0,0,0" pretext="" role="704" width="140" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="ft_msg18" height="20"/>
+         </messagewidget>
+         <messagewidget xmi.id="msg19" x="300" y="860" width="230" height="8" linecolor="#7a5230" linewidth="1" fillcolor="none" usefillcolor="0" textcolor="#000000" font="Sans Serif,9,-1,5,50,0,0,0,0,0" isinstance="0" showstereotype="0" widgetaid="lw_dlg" widgetbid="lw_page" operation="сохранено" sequencemessagetype="1001" textid="ft_msg19">
+          <linepath>
+           <startpoint startx="530" starty="860"/>
+           <endpoint endx="300" endy="860"/>
+          </linepath>
+          <floatingtext linecolor="none" usesdiagramfillcolor="1" linewidth="none" textcolor="#000000" usesdiagramusefillcolor="1" x="310" y="840" text="сохранено" font="Sans Serif,9,-1,5,50,0,0,0,0,0" pretext="" role="704" width="70" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="ft_msg19" height="20"/>
+         </messagewidget>
+         <messagewidget xmi.id="msg20" x="300" y="900" width="50" height="20" linecolor="#7a5230" linewidth="1" fillcolor="none" usefillcolor="0" textcolor="#000000" font="Sans Serif,9,-1,5,50,0,0,0,0,0" isinstance="0" showstereotype="0" widgetaid="lw_page" widgetbid="lw_page" operation="обновить список" sequencemessagetype="1000" textid="ft_msg20">
+          <linepath>
+           <startpoint startx="300" starty="900"/>
+           <endpoint endx="350" endy="900"/>
+          </linepath>
+          <floatingtext linecolor="none" usesdiagramfillcolor="1" linewidth="none" textcolor="#000000" usesdiagramusefillcolor="1" x="310" y="880" text="обновить список" font="Sans Serif,9,-1,5,50,0,0,0,0,0" pretext="" role="705" width="110" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="ft_msg20" height="20"/>
+         </messagewidget>
+        </messages>
+        <associations/>
+       </diagram>
+      </diagrams>
+     </XMI.extension>
+    </UML:Model>
+    <UML:Model stereotype="folder" visibility="public" isSpecification="false" namespace="m1" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="Use_Case_View" name="Use Case View">
+     <UML:Namespace.ownedElement/>
+    </UML:Model>
+    <UML:Model stereotype="folder" visibility="public" isSpecification="false" namespace="m1" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="Component_View" name="Component View">
+     <UML:Namespace.ownedElement/>
+    </UML:Model>
+    <UML:Model stereotype="folder" visibility="public" isSpecification="false" namespace="m1" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="Deployment_View" name="Deployment View">
+     <UML:Namespace.ownedElement/>
+    </UML:Model>
+    <UML:Model stereotype="folder" visibility="public" isSpecification="false" namespace="m1" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="Entity_Relationship_Model" name="Entity Relationship Model">
+     <UML:Namespace.ownedElement/>
+    </UML:Model>
+   </UML:Namespace.ownedElement>
+  </UML:Model>
+ </XMI.content>
+ <XMI.extensions xmi.extender="umbrello">
+  <docsettings viewid="dgm_seq_order" uniqueid="note_loop" documentation=""/>
+  <listview>
+   <listitem open="1" type="800" id="Views">
+    <listitem open="1" type="802" id="Use Case View"/>
+    <listitem open="1" type="836" id="Entity Relationship Model"/>
+    <listitem open="1" type="821" id="Component View"/>
+    <listitem open="1" type="801" id="Logical View">
+     <listitem open="1" type="810" id="dgm_seq_order" label="Создание заказа"/>
+     <listitem open="0" type="813" id="obj_user"/>
+     <listitem open="0" type="813" id="obj_page"/>
+     <listitem open="0" type="813" id="obj_dlg"/>
+     <listitem open="0" type="813" id="obj_db"/>
+     <listitem open="0" type="813" id="obj_pg"/>
+    </listitem>
+    <listitem open="1" type="827" id="Deployment View"/>
+   </listitem>
+  </listview>
+  <codegeneration>
+   <codegenerator language="C++"/>
+  </codegeneration>
+ </XMI.extensions>
+</XMI>

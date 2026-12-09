@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<XMI verified="false" xmi.version="1.2" timestamp="2026-12-07T12:00:00" xmlns:UML="http://schema.omg.org/spec/UML/1.3">
+ <XMI.header>
+  <XMI.documentation>
+   <XMI.exporter>umbrello uml modeller http://umbrello.kde.org</XMI.exporter>
+   <XMI.exporterVersion>2.35.0</XMI.exporterVersion>
+   <XMI.exporterEncoding>UnicodeUTF8</XMI.exporterEncoding>
+  </XMI.documentation>
+  <XMI.metamodel xmi.version="1.3" href="UML.xml" xmi.name="UML"/>
+ </XMI.header>
+ <XMI.content>
+  <UML:Model isSpecification="false" isAbstract="false" isLeaf="false" xmi.id="m1" isRoot="false" name="UML Model">
+   <UML:Namespace.ownedElement>
+    <UML:Stereotype visibility="public" isSpecification="false" namespace="m1" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="folder" name="folder"/>
+    <UML:Stereotype visibility="public" isSpecification="false" namespace="m1" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="datatype" name="datatype"/>
+    <UML:Model stereotype="folder" visibility="public" isSpecification="false" namespace="m1" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="Logical_View" name="Logical View">
+     <UML:Namespace.ownedElement/>
+    </UML:Model>
+    <UML:Model stereotype="folder" visibility="public" isSpecification="false" namespace="m1" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="Use_Case_View" name="Use Case View">
+     <UML:Namespace.ownedElement/>
+    </UML:Model>
+    <UML:Model stereotype="folder" visibility="public" isSpecification="false" namespace="m1" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="Component_View" name="Component View">
+     <UML:Namespace.ownedElement>
+      <UML:Component visibility="public" isSpecification="false" namespace="Component_View" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="cmp_login" name="Окно входа LoginWindow"/>
+      <UML:Component visibility="public" isSpecification="false" namespace="Component_View" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="cmp_main" name="Главное окно MainWindow"/>
+      <UML:Component visibility="public" isSpecification="false" namespace="Component_View" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="cmp_dash" name="Дашборд DashboardPage"/>
+      <UML:Component visibility="public" isSpecification="false" namespace="Component_View" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="cmp_orders" name="Заказы OrdersPage"/>
+      <UML:Component visibility="public" isSpecification="false" namespace="Component_View" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="cmp_clients" name="Клиенты ClientsPage"/>
+      <UML:Component visibility="public" isSpecification="false" namespace="Component_View" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="cmp_products" name="Изделия ProductsPage"/>
+      <UML:Component visibility="public" isSpecification="false" namespace="Component_View" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="cmp_materials" name="Склад MaterialsPage"/>
+      <UML:Component visibility="public" isSpecification="false" namespace="Component_View" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="cmp_reports" name="Отчёты ReportsPage"/>
+      <UML:Component visibility="public" isSpecification="false" namespace="Component_View" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="cmp_users" name="Пользователи UsersPage"/>
+      <UML:Component visibility="public" isSpecification="false" namespace="Component_View" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="cmp_orderedit" name="Карточка заказа OrderEditWindow"/>
+      <UML:Component visibility="public" isSpecification="false" namespace="Component_View" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="cmp_payment" name="Оплата PaymentWindow"/>
+      <UML:Component visibility="public" isSpecification="false" namespace="Component_View" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="cmp_clientedit" name="Клиент ClientEditWindow"/>
+      <UML:Component visibility="public" isSpecification="false" namespace="Component_View" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="cmp_productedit" name="Изделие ProductEditWindow"/>
+      <UML:Component visibility="public" isSpecification="false" namespace="Component_View" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="cmp_materialedit" name="Материал MaterialEditWindow"/>
+      <UML:Component visibility="public" isSpecification="false" namespace="Component_View" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="cmp_movement" name="Движение MovementWindow"/>
+      <UML:Component visibility="public" isSpecification="false" namespace="Component_View" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="cmp_useredit" name="Пользователь UserEditWindow"/>
+      <UML:Dependency visibility="public" isSpecification="false" namespace="Component_View" supplier="cmp_main" xmi.id="dep_login_main" client="cmp_login" name="успешный вход"/>
+      <UML:Dependency visibility="public" isSpecification="false" namespace="Component_View" supplier="cmp_dash" xmi.id="dep_main_dash" client="cmp_main" name=""/>
+      <UML:Dependency visibility="public" isSpecification="false" namespace="Component_View" supplier="cmp_orders" xmi.id="dep_main_orders" client="cmp_main" name=""/>
+      <UML:Dependency visibility="public" isSpecification="false" namespace="Component_View" supplier="cmp_clients" xmi.id="dep_main_clients" client="cmp_main" name=""/>
+      <UML:Dependency visibility="public" isSpecification="false" namespace="Component_View" supplier="cmp_products" xmi.id="dep_main_products" client="cmp_main" name=""/>
+      <UML:Dependency visibility="public" isSpecification="false" namespace="Component_View" supplier="cmp_materials" xmi.id="dep_main_materials" client="cmp_main" name=""/>
+      <UML:Dependency visibility="public" isSpecification="false" namespace="Component_View" supplier="cmp_reports" xmi.id="dep_main_reports" client="cmp_main" name=""/>
+      <UML:Dependency visibility="public" isSpecification="false" namespace="Component_View" supplier="cmp_users" xmi.id="dep_main_users" client="cmp_main" name=""/>
+      <UML:Dependency visibility="public" isSpecification="false" namespace="Component_View" supplier="cmp_orderedit" xmi.id="dep_orders_orderedit" client="cmp_orders" name="создать / изменить"/>
+      <UML:Dependency visibility="public" isSpecification="false" namespace="Component_View" supplier="cmp_payment" xmi.id="dep_orders_payment" client="cmp_orders" name="оплатить"/>
+      <UML:Dependency visibility="public" isSpecification="false" namespace="Component_View" supplier="cmp_clientedit" xmi.id="dep_clients_clientedit" client="cmp_clients" name="создать / изменить"/>
+      <UML:Dependency visibility="public" isSpecification="false" namespace="Component_View" supplier="cmp_productedit" xmi.id="dep_products_productedit" client="cmp_products" name="создать / изменить"/>
+      <UML:Dependency visibility="public" isSpecification="false" namespace="Component_View" supplier="cmp_materialedit" xmi.id="dep_materials_materialedit" client="cmp_materials" name="изменить"/>
+      <UML:Dependency visibility="public" isSpecification="false" namespace="Component_View" supplier="cmp_movement" xmi.id="dep_materials_movement" client="cmp_materials" name="приход / расход"/>
+      <UML:Dependency visibility="public" isSpecification="false" namespace="Component_View" supplier="cmp_useredit" xmi.id="dep_users_useredit" client="cmp_users" name="создать / изменить"/>
+     </UML:Namespace.ownedElement>
+     <XMI.extension xmi.extender="umbrello">
+      <diagrams>
+       <diagram showopsig="1" linecolor="#7a5230" snapx="25" showattribassocs="1" snapy="25" linewidth="1" showattsig="1" textcolor="#000000" isopen="1" showpackage="1" showpubliconly="0" showstereotype="0" name="Навигация и роли" font="Sans Serif,9,-1,0,50,0,0,0,0,0" canvasheight="680" canvaswidth="1500" localid="-1" snapcsgrid="0" showgrid="1" showops="1" griddotcolor="#d3d3d3" backgroundcolor="#ffffff" usefillcolor="1" fillcolor="#fff8e7" zoom="100" xmi.id="dgm_nav" documentation="Навигация по окнам и роли" showscope="1" snapgrid="1" showatts="1" type="7">
+        <widgets>
+         <componentwidget xmi.id="cmp_login" x="40" y="40" width="200" height="50" linecolor="#7a5230" linewidth="1" fillcolor="#fff8e7" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" textcolor="#000000" font="Sans Serif,9,-1,5,50,0,0,0,0,0" showstereotype="0" isinstance="0"/>
+         <componentwidget xmi.id="cmp_main" x="40" y="160" width="200" height="50" linecolor="#7a5230" linewidth="1" fillcolor="#fff8e7" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" textcolor="#000000" font="Sans Serif,9,-1,5,50,0,0,0,0,0" showstereotype="0" isinstance="0"/>
+         <componentwidget xmi.id="cmp_dash" x="320" y="40" width="180" height="50" linecolor="#7a5230" linewidth="1" fillcolor="#fff8e7" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" textcolor="#000000" font="Sans Serif,9,-1,5,50,0,0,0,0,0" showstereotype="0" isinstance="0"/>
+         <componentwidget xmi.id="cmp_orders" x="520" y="40" width="180" height="50" linecolor="#7a5230" linewidth="1" fillcolor="#fff8e7" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" textcolor="#000000" font="Sans Serif,9,-1,5,50,0,0,0,0,0" showstereotype="0" isinstance="0"/>
+         <componentwidget xmi.id="cmp_clients" x="720" y="40" width="180" height="50" linecolor="#7a5230" linewidth="1" fillcolor="#fff8e7" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" textcolor="#000000" font="Sans Serif,9,-1,5,50,0,0,0,0,0" showstereotype="0" isinstance="0"/>
+         <componentwidget xmi.id="cmp_products" x="920" y="40" width="180" height="50" linecolor="#7a5230" linewidth="1" fillcolor="#fff8e7" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" textcolor="#000000" font="Sans Serif,9,-1,5,50,0,0,0,0,0" showstereotype="0" isinstance="0"/>
+         <componentwidget xmi.id="cmp_materials" x="1120" y="40" width="180" height="50" linecolor="#7a5230" linewidth="1" fillcolor="#fff8e7" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" textcolor="#000000" font="Sans Serif,9,-1,5,50,0,0,0,0,0" showstereotype="0" isinstance="0"/>
+         <componentwidget xmi.id="cmp_reports" x="320" y="140" width="180" height="50" linecolor="#7a5230" linewidth="1" fillcolor="#fff8e7" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" textcolor="#000000" font="Sans Serif,9,-1,5,50,0,0,0,0,0" showstereotype="0" isinstance="0"/>
+         <componentwidget xmi.id="cmp_users" x="520" y="140" width="180" height="50" linecolor="#7a5230" linewidth="1" fillcolor="#fff8e7" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" textcolor="#000000" font="Sans Serif,9,-1,5,50,0,0,0,0,0" showstereotype="0" isinstance="0"/>
+         <componentwidget xmi.id="cmp_orderedit" x="320" y="300" width="200" height="50" linecolor="#7a5230" linewidth="1" fillcolor="#fff8e7" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" textcolor="#000000" font="Sans Serif,9,-1,5,50,0,0,0,0,0" showstereotype="0" isinstance="0"/>
+         <componentwidget xmi.id="cmp_payment" x="540" y="300" width="200" height="50" linecolor="#7a5230" linewidth="1" fillcolor="#fff8e7" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" textcolor="#000000" font="Sans Serif,9,-1,5,50,0,0,0,0,0" showstereotype="0" isinstance="0"/>
+         <componentwidget xmi.id="cmp_clientedit" x="760" y="300" width="200" height="50" linecolor="#7a5230" linewidth="1" fillcolor="#fff8e7" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" textcolor="#000000" font="Sans Serif,9,-1,5,50,0,0,0,0,0" showstereotype="0" isinstance="0"/>
+         <componentwidget xmi.id="cmp_productedit" x="980" y="300" width="200" height="50" linecolor="#7a5230" linewidth="1" fillcolor="#fff8e7" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" textcolor="#000000" font="Sans Serif,9,-1,5,50,0,0,0,0,0" showstereotype="0" isinstance="0"/>
+         <componentwidget xmi.id="cmp_materialedit" x="320" y="390" width="200" height="50" linecolor="#7a5230" linewidth="1" fillcolor="#fff8e7" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" textcolor="#000000" font="Sans Serif,9,-1,5,50,0,0,0,0,0" showstereotype="0" isinstance="0"/>
+         <componentwidget xmi.id="cmp_movement" x="540" y="390" width="200" height="50" linecolor="#7a5230" linewidth="1" fillcolor="#fff8e7" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" textcolor="#000000" font="Sans Serif,9,-1,5,50,0,0,0,0,0" showstereotype="0" isinstance="0"/>
+         <componentwidget xmi.id="cmp_useredit" x="760" y="390" width="200" height="50" linecolor="#7a5230" linewidth="1" fillcolor="#fff8e7" usefillcolor="1" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" textcolor="#000000" font="Sans Serif,9,-1,5,50,0,0,0,0,0" showstereotype="0" isinstance="0"/>
+         <notewidget width="240" showstereotype="0" x="760" noteType="0" usesdiagramusefillcolor="0" y="140" usesdiagramfillcolor="0" isinstance="0" fillcolor="#fff4d6" height="60" linecolor="#c9a227" xmi.id="note_users" textcolor="#000000" usefillcolor="1" linewidth="1" font="Sans Serif,9,-1,0,50,0,0,0,0,0" text="Виден только администратору."/>
+         <notewidget width="440" showstereotype="0" x="320" noteType="0" usesdiagramusefillcolor="0" y="500" usesdiagramfillcolor="0" isinstance="0" fillcolor="#fff4d6" height="90" linecolor="#c9a227" xmi.id="note_orders" textcolor="#000000" usefillcolor="1" linewidth="1" font="Sans Serif,9,-1,0,50,0,0,0,0,0" text="Менеджер и админ: полный доступ.&#10;Мастер: только свои заказы,&#10;смена производственного статуса."/>
+         <notewidget width="440" showstereotype="0" x="760" noteType="0" usesdiagramusefillcolor="0" y="500" usesdiagramfillcolor="0" isinstance="0" fillcolor="#fff4d6" height="70" linecolor="#c9a227" xmi.id="note_clients" textcolor="#000000" usefillcolor="1" linewidth="1" font="Sans Serif,9,-1,0,50,0,0,0,0,0" text="Менеджер и админ.&#10;Мастер не видит раздел."/>
+        </widgets>
+        <messages/>
+        <associations>
+         <assocwidget indexa="1" indexb="1" widgetaid="cmp_login" widgetbid="cmp_main" xmi.id="dep_login_main" type="502" linecolor="#7a5230" linewidth="1" textcolor="#000000" usefillcolor="0" fillcolor="#000000" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" totalcounta="1" totalcountb="1" visibilityA="0" visibilityB="0" changeabilityA="900" changeabilityB="900">
+          <linepath>
+           <startpoint startx="140" starty="90"/>
+           <endpoint endx="140" endy="160"/>
+          </linepath>
+          <floatingtext role="703" xmi.id="ft_nav1" x="150" y="112" width="90" height="20" text="успешный вход" font="Sans Serif,9,-1,5,50,0,0,0,0,0" pretext="" posttext="" fillcolor="none" usefillcolor="1" linecolor="none" linewidth="none" textcolor="#000000" usesdiagramfillcolor="1" usesdiagramusefillcolor="1" isinstance="0"/>
+         </assocwidget>
+         <assocwidget indexa="1" indexb="1" widgetaid="cmp_main" widgetbid="cmp_dash" xmi.id="dep_main_dash" type="502" linecolor="#7a5230" linewidth="1" textcolor="#000000" usefillcolor="0" fillcolor="#000000" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" totalcounta="1" totalcountb="1" visibilityA="0" visibilityB="0" changeabilityA="900" changeabilityB="900">
+          <linepath>
+           <startpoint startx="240" starty="185"/>
+           <endpoint endx="320" endy="65"/>
+          </linepath>
+         </assocwidget>
+         <assocwidget indexa="1" indexb="1" widgetaid="cmp_main" widgetbid="cmp_orders" xmi.id="dep_main_orders" type="502" linecolor="#7a5230" linewidth="1" textcolor="#000000" usefillcolor="0" fillcolor="#000000" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" totalcounta="1" totalcountb="1" visibilityA="0" visibilityB="0" changeabilityA="900" changeabilityB="900">
+          <linepath>
+           <startpoint startx="240" starty="185"/>
+           <endpoint endx="520" endy="65"/>
+          </linepath>
+         </assocwidget>
+         <assocwidget indexa="1" indexb="1" widgetaid="cmp_main" widgetbid="cmp_clients" xmi.id="dep_main_clients" type="502" linecolor="#7a5230" linewidth="1" textcolor="#000000" usefillcolor="0" fillcolor="#000000" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" totalcounta="1" totalcountb="1" visibilityA="0" visibilityB="0" changeabilityA="900" changeabilityB="900">
+          <linepath>
+           <startpoint startx="240" starty="185"/>
+           <endpoint endx="720" endy="65"/>
+          </linepath>
+         </assocwidget>
+         <assocwidget indexa="1" indexb="1" widgetaid="cmp_main" widgetbid="cmp_products" xmi.id="dep_main_products" type="502" linecolor="#7a5230" linewidth="1" textcolor="#000000" usefillcolor="0" fillcolor="#000000" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" totalcounta="1" totalcountb="1" visibilityA="0" visibilityB="0" changeabilityA="900" changeabilityB="900">
+          <linepath>
+           <startpoint startx="240" starty="185"/>
+           <endpoint endx="920" endy="65"/>
+          </linepath>
+         </assocwidget>
+         <assocwidget indexa="1" indexb="1" widgetaid="cmp_main" widgetbid="cmp_materials" xmi.id="dep_main_materials" type="502" linecolor="#7a5230" linewidth="1" textcolor="#000000" usefillcolor="0" fillcolor="#000000" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" totalcounta="1" totalcountb="1" visibilityA="0" visibilityB="0" changeabilityA="900" changeabilityB="900">
+          <linepath>
+           <startpoint startx="240" starty="185"/>
+           <endpoint endx="1120" endy="65"/>
+          </linepath>
+         </assocwidget>
+         <assocwidget indexa="1" indexb="1" widgetaid="cmp_main" widgetbid="cmp_reports" xmi.id="dep_main_reports" type="502" linecolor="#7a5230" linewidth="1" textcolor="#000000" usefillcolor="0" fillcolor="#000000" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" totalcounta="1" totalcountb="1" visibilityA="0" visibilityB="0" changeabilityA="900" changeabilityB="900">
+          <linepath>
+           <startpoint startx="240" starty="185"/>
+           <endpoint endx="320" endy="165"/>
+          </linepath>
+         </assocwidget>
+         <assocwidget indexa="1" indexb="1" widgetaid="cmp_main" widgetbid="cmp_users" xmi.id="dep_main_users" type="502" linecolor="#7a5230" linewidth="1" textcolor="#000000" usefillcolor="0" fillcolor="#000000" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" totalcounta="1" totalcountb="1" visibilityA="0" visibilityB="0" changeabilityA="900" changeabilityB="900">
+          <linepath>
+           <startpoint startx="240" starty="185"/>
+           <endpoint endx="520" endy="165"/>
+          </linepath>
+         </assocwidget>
+         <assocwidget indexa="1" indexb="1" widgetaid="cmp_orders" widgetbid="cmp_orderedit" xmi.id="dep_orders_orderedit" type="502" linecolor="#7a5230" linewidth="1" textcolor="#000000" usefillcolor="0" fillcolor="#000000" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" totalcounta="1" totalcountb="1" visibilityA="0" visibilityB="0" changeabilityA="900" changeabilityB="900">
+          <linepath>
+           <startpoint startx="610" starty="90"/>
+           <endpoint endx="420" endy="300"/>
+          </linepath>
+          <floatingtext role="703" xmi.id="ft_nav2" x="470" y="170" width="120" height="20" text="создать / изменить" font="Sans Serif,9,-1,5,50,0,0,0,0,0" pretext="" posttext="" fillcolor="none" usefillcolor="1" linecolor="none" linewidth="none" textcolor="#000000" usesdiagramfillcolor="1" usesdiagramusefillcolor="1" isinstance="0"/>
+         </assocwidget>
+         <assocwidget indexa="1" indexb="1" widgetaid="cmp_orders" widgetbid="cmp_payment" xmi.id="dep_orders_payment" type="502" linecolor="#7a5230" linewidth="1" textcolor="#000000" usefillcolor="0" fillcolor="#000000" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" totalcounta="1" totalcountb="1" visibilityA="0" visibilityB="0" changeabilityA="900" changeabilityB="900">
+          <linepath>
+           <startpoint startx="610" starty="90"/>
+           <endpoint endx="640" endy="300"/>
+          </linepath>
+          <floatingtext role="703" xmi.id="ft_nav3" x="650" y="170" width="70" height="20" text="оплатить" font="Sans Serif,9,-1,5,50,0,0,0,0,0" pretext="" posttext="" fillcolor="none" usefillcolor="1" linecolor="none" linewidth="none" textcolor="#000000" usesdiagramfillcolor="1" usesdiagramusefillcolor="1" isinstance="0"/>
+         </assocwidget>
+         <assocwidget indexa="1" indexb="1" widgetaid="cmp_clients" widgetbid="cmp_clientedit" xmi.id="dep_clients_clientedit" type="502" linecolor="#7a5230" linewidth="1" textcolor="#000000" usefillcolor="0" fillcolor="#000000" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" totalcounta="1" totalcountb="1" visibilityA="0" visibilityB="0" changeabilityA="900" changeabilityB="900">
+          <linepath>
+           <startpoint startx="810" starty="90"/>
+           <endpoint endx="860" endy="300"/>
+          </linepath>
+          <floatingtext role="703" xmi.id="ft_nav4" x="870" y="170" width="120" height="20" text="создать / изменить" font="Sans Serif,9,-1,5,50,0,0,0,0,0" pretext="" posttext="" fillcolor="none" usefillcolor="1" linecolor="none" linewidth="none" textcolor="#000000" usesdiagramfillcolor="1" usesdiagramusefillcolor="1" isinstance="0"/>
+         </assocwidget>
+         <assocwidget indexa="1" indexb="1" widgetaid="cmp_products" widgetbid="cmp_productedit" xmi.id="dep_products_productedit" type="502" linecolor="#7a5230" linewidth="1" textcolor="#000000" usefillcolor="0" fillcolor="#000000" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" totalcounta="1" totalcountb="1" visibilityA="0" visibilityB="0" changeabilityA="900" changeabilityB="900">
+          <linepath>
+           <startpoint startx="1010" starty="90"/>
+           <endpoint endx="1080" endy="300"/>
+          </linepath>
+          <floatingtext role="703" xmi.id="ft_nav5" x="1090" y="170" width="120" height="20" text="создать / изменить" font="Sans Serif,9,-1,5,50,0,0,0,0,0" pretext="" posttext="" fillcolor="none" usefillcolor="1" linecolor="none" linewidth="none" textcolor="#000000" usesdiagramfillcolor="1" usesdiagramusefillcolor="1" isinstance="0"/>
+         </assocwidget>
+         <assocwidget indexa="1" indexb="1" widgetaid="cmp_materials" widgetbid="cmp_materialedit" xmi.id="dep_materials_materialedit" type="502" linecolor="#7a5230" linewidth="1" textcolor="#000000" usefillcolor="0" fillcolor="#000000" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" totalcounta="1" totalcountb="1" visibilityA="0" visibilityB="0" changeabilityA="900" changeabilityB="900">
+          <linepath>
+           <startpoint startx="1210" starty="90"/>
+           <endpoint endx="420" endy="390"/>
+          </linepath>
+          <floatingtext role="703" xmi.id="ft_nav6" x="700" y="220" width="70" height="20" text="изменить" font="Sans Serif,9,-1,5,50,0,0,0,0,0" pretext="" posttext="" fillcolor="none" usefillcolor="1" linecolor="none" linewidth="none" textcolor="#000000" usesdiagramfillcolor="1" usesdiagramusefillcolor="1" isinstance="0"/>
+         </assocwidget>
+         <assocwidget indexa="1" indexb="1" widgetaid="cmp_materials" widgetbid="cmp_movement" xmi.id="dep_materials_movement" type="502" linecolor="#7a5230" linewidth="1" textcolor="#000000" usefillcolor="0" fillcolor="#000000" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" totalcounta="1" totalcountb="1" visibilityA="0" visibilityB="0" changeabilityA="900" changeabilityB="900">
+          <linepath>
+           <startpoint startx="1210" starty="90"/>
+           <endpoint endx="640" endy="390"/>
+          </linepath>
+          <floatingtext role="703" xmi.id="ft_nav7" x="900" y="220" width="110" height="20" text="приход / расход" font="Sans Serif,9,-1,5,50,0,0,0,0,0" pretext="" posttext="" fillcolor="none" usefillcolor="1" linecolor="none" linewidth="none" textcolor="#000000" usesdiagramfillcolor="1" usesdiagramusefillcolor="1" isinstance="0"/>
+         </assocwidget>
+         <assocwidget indexa="1" indexb="1" widgetaid="cmp_users" widgetbid="cmp_useredit" xmi.id="dep_users_useredit" type="502" linecolor="#7a5230" linewidth="1" textcolor="#000000" usefillcolor="0" fillcolor="#000000" usesdiagramfillcolor="0" usesdiagramusefillcolor="0" totalcounta="1" totalcountb="1" visibilityA="0" visibilityB="0" changeabilityA="900" changeabilityB="900">
+          <linepath>
+           <startpoint startx="610" starty="190"/>
+           <endpoint endx="860" endy="390"/>
+          </linepath>
+          <floatingtext role="703" xmi.id="ft_nav8" x="700" y="270" width="120" height="20" text="создать / изменить" font="Sans Serif,9,-1,5,50,0,0,0,0,0" pretext="" posttext="" fillcolor="none" usefillcolor="1" linecolor="none" linewidth="none" textcolor="#000000" usesdiagramfillcolor="1" usesdiagramusefillcolor="1" isinstance="0"/>
+         </assocwidget>
+        </associations>
+       </diagram>
+      </diagrams>
+     </XMI.extension>
+    </UML:Model>
+    <UML:Model stereotype="folder" visibility="public" isSpecification="false" namespace="m1" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="Deployment_View" name="Deployment View">
+     <UML:Namespace.ownedElement/>
+    </UML:Model>
+    <UML:Model stereotype="folder" visibility="public" isSpecification="false" namespace="m1" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="Entity_Relationship_Model" name="Entity Relationship Model">
+     <UML:Namespace.ownedElement/>
+    </UML:Model>
+   </UML:Namespace.ownedElement>
+  </UML:Model>
+ </XMI.content>
+ <XMI.extensions xmi.extender="umbrello">
+  <docsettings viewid="dgm_nav" uniqueid="note_users" documentation=""/>
+  <listview>
+   <listitem open="1" type="800" id="Views">
+    <listitem open="1" type="802" id="Use Case View"/>
+    <listitem open="1" type="836" id="Entity Relationship Model"/>
+    <listitem open="1" type="821" id="Component View">
+     <listitem open="1" type="819" id="dgm_nav" label="Навигация и роли"/>
+     <listitem open="0" type="822" id="cmp_login"/>
+     <listitem open="0" type="822" id="cmp_main"/>
+     <listitem open="0" type="822" id="cmp_dash"/>
+     <listitem open="0" type="822" id="cmp_orders"/>
+     <listitem open="0" type="822" id="cmp_clients"/>
+     <listitem open="0" type="822" id="cmp_products"/>
+     <listitem open="0" type="822" id="cmp_materials"/>
+     <listitem open="0" type="822" id="cmp_reports"/>
+     <listitem open="0" type="822" id="cmp_users"/>
+     <listitem open="0" type="822" id="cmp_orderedit"/>
+     <listitem open="0" type="822" id="cmp_payment"/>
+     <listitem open="0" type="822" id="cmp_clientedit"/>
+     <listitem open="0" type="822" id="cmp_productedit"/>
+     <listitem open="0" type="822" id="cmp_materialedit"/>
+     <listitem open="0" type="822" id="cmp_movement"/>
+     <listitem open="0" type="822" id="cmp_useredit"/>
+    </listitem>
+    <listitem open="1" type="801" id="Logical View"/>
+    <listitem open="1" type="827" id="Deployment View"/>
+   </listitem>
+  </listview>
+  <codegeneration>
+   <codegenerator language="C++"/>
+  </codegeneration>
+ </XMI.extensions>
+</XMI>

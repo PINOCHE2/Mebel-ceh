@@ -1,0 +1,41 @@
+<Window x:Class="MebelCeh.Dialogs.PaymentWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Оплата заказа" Height="340" Width="470"
+        WindowStartupLocation="CenterOwner" ResizeMode="NoResize">
+    <Grid Margin="24">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock x:Name="TitleText" Style="{StaticResource H2}"/>
+        <TextBlock x:Name="DebtText" Grid.Row="1" Style="{StaticResource Muted}" Margin="0,6,0,16"/>
+
+        <Grid Grid.Row="2">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="16"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+            <StackPanel>
+                <TextBlock Text="Сумма, ₽ *" FontWeight="SemiBold"/>
+                <TextBox x:Name="AmountBox" Margin="0,5,0,0"/>
+            </StackPanel>
+            <StackPanel Grid.Column="2">
+                <TextBlock Text="Дата" FontWeight="SemiBold"/>
+                <DatePicker x:Name="DateBox" Margin="0,5,0,0"/>
+            </StackPanel>
+        </Grid>
+
+        <StackPanel Grid.Row="5" Orientation="Horizontal" HorizontalAlignment="Right">
+            <Button Content="Отмена" Style="{StaticResource GhostBtn}" Margin="0,0,8,0"
+                    IsCancel="True" Click="Cancel_Click"/>
+            <Button Content="Принять оплату" Style="{StaticResource Btn}" IsDefault="True" Click="Save_Click"/>
+        </StackPanel>
+    </Grid>
+</Window>

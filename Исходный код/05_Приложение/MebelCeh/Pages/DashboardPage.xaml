@@ -1,0 +1,78 @@
+<UserControl x:Class="MebelCeh.Pages.DashboardPage"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <ScrollViewer VerticalScrollBarVisibility="Auto">
+        <StackPanel>
+            <Grid Margin="0,0,0,18">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+
+                <Border Grid.Column="0" Style="{StaticResource Card}" Margin="0,0,10,0">
+                    <StackPanel>
+                        <TextBlock Text="Активные заказы" Style="{StaticResource Muted}" FontSize="12"/>
+                        <TextBlock x:Name="ActiveOrdersText" Text="0" FontSize="30" FontWeight="SemiBold" Margin="0,6,0,0"/>
+                    </StackPanel>
+                </Border>
+                <Border Grid.Column="1" Style="{StaticResource Card}" Margin="0,0,10,0">
+                    <StackPanel>
+                        <TextBlock Text="Клиенты" Style="{StaticResource Muted}" FontSize="12"/>
+                        <TextBlock x:Name="ClientsText" Text="0" FontSize="30" FontWeight="SemiBold" Margin="0,6,0,0"/>
+                    </StackPanel>
+                </Border>
+                <Border Grid.Column="2" Style="{StaticResource Card}" Margin="0,0,10,0">
+                    <StackPanel>
+                        <TextBlock Text="Изделия" Style="{StaticResource Muted}" FontSize="12"/>
+                        <TextBlock x:Name="ProductsText" Text="0" FontSize="30" FontWeight="SemiBold" Margin="0,6,0,0"/>
+                    </StackPanel>
+                </Border>
+                <Border Grid.Column="3" Style="{StaticResource Card}">
+                    <StackPanel>
+                        <TextBlock Text="Долг по заказам" Style="{StaticResource Muted}" FontSize="12"/>
+                        <TextBlock x:Name="DebtText" Text="0 ₽" FontSize="26" FontWeight="SemiBold"
+                                   Foreground="{StaticResource Danger}" Margin="0,6,0,0"/>
+                    </StackPanel>
+                </Border>
+            </Grid>
+
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="1.35*"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+
+                <Border Grid.Column="0" Style="{StaticResource Card}" Margin="0,0,10,0">
+                    <DockPanel>
+                        <TextBlock DockPanel.Dock="Top" Text="Последние заказы" Style="{StaticResource H2}" Margin="0,0,0,10"/>
+                        <DataGrid x:Name="RecentGrid" Height="300">
+                            <DataGrid.Columns>
+                                <DataGridTextColumn Header="Номер" Binding="{Binding OrderNumber}" Width="100"/>
+                                <DataGridTextColumn Header="Клиент" Binding="{Binding ClientName}" Width="*" MinWidth="110"/>
+                                <DataGridTextColumn Header="Статус" Binding="{Binding StatusName}" Width="120"/>
+                                <DataGridTextColumn Header="Сумма" Binding="{Binding TotalAmount, StringFormat=N2}" Width="105"/>
+                                <DataGridTextColumn Header="Долг" Binding="{Binding Debt, StringFormat=N2}" Width="95"/>
+                            </DataGrid.Columns>
+                        </DataGrid>
+                    </DockPanel>
+                </Border>
+
+                <Border Grid.Column="1" Style="{StaticResource Card}">
+                    <DockPanel>
+                        <TextBlock DockPanel.Dock="Top" Text="Требуется закупка" Style="{StaticResource H2}" Margin="0,0,0,10"/>
+                        <DataGrid x:Name="LowStockGrid" Height="300">
+                            <DataGrid.Columns>
+                                <DataGridTextColumn Header="Материал" Binding="{Binding Name}" Width="*"/>
+                                <DataGridTextColumn Header="Остаток" Binding="{Binding StockQty, StringFormat=N3}" Width="90"/>
+                                <DataGridTextColumn Header="Минимум" Binding="{Binding MinStock, StringFormat=N3}" Width="90"/>
+                                <DataGridTextColumn Header="Не хватает" Binding="{Binding ShortageQty, StringFormat=N3}" Width="100"/>
+                            </DataGrid.Columns>
+                        </DataGrid>
+                    </DockPanel>
+                </Border>
+            </Grid>
+        </StackPanel>
+    </ScrollViewer>
+</UserControl>
