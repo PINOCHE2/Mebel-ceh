@@ -1,0 +1,76 @@
+@startuml Архитектура_приложения
+skinparam backgroundColor #FFFFFF
+skinparam shadowing false
+skinparam defaultFontName "Segoe UI"
+skinparam defaultFontSize 12
+skinparam componentStyle rectangle
+skinparam packageStyle rectangle
+skinparam ArrowColor #7A5230
+skinparam component {
+  BackgroundColor #FFF8E7
+  BorderColor #7A5230
+  FontColor #2B1B0E
+}
+skinparam database {
+  BackgroundColor #E8F0E3
+  BorderColor #4F6B3A
+}
+skinparam note {
+  BackgroundColor #FFF4D6
+  BorderColor #C9A227
+}
+
+title Архитектура ИС «Мебельный цех» (двухзвенная)
+
+package "WPF-клиент  MebelCeh.exe" as client {
+
+  package "UI (представление)" {
+    [LoginWindow] as login
+    [MainWindow\nменю + контент] as main
+    [Страницы\nDashboard / Orders /\nClients / Products /\nMaterials / Reports / Users] as pages
+    [Диалоги\nOrderEdit / Payment /\nClientEdit / Movement] as dialogs
+  }
+
+  package "Сервисы" {
+    [Session\nтекущий пользователь,\nроль, права] as session
+    [PasswordHasher\ncrypt / gen_salt] as pwd
+    [DbSettings\nстрока подключения] as cfg
+  }
+
+  package "Доступ к данным" {
+    [AppDbContext\nEF Core] as db
+    [Модели\nсущности + keyless views] as models
+  }
+}
+
+database "PostgreSQL 16\nDocker-контейнер" as pg {
+  [Таблицы\n16 шт.] as tables
+  [Представления\n7 шт.] as views
+  [Триггеры\nостатки, история] as triggers
+}
+
+login --> pwd : проверить пароль
+login --> session : сохранить пользователя
+main --> session : ФИО, роль
+main --> pages
+pages --> dialogs
+pages --> db : LINQ / SaveChanges
+dialogs --> db
+db --> models : маппинг
+db --> tables : Npgsql
+db --> views : SELECT
+tables <.. triggers : автоматически
+views ..> tables : читают
+
+note right of db
+  Один DbContext на операцию:
+  using var db = new AppDbContext();
+  Для списков — AsNoTracking().
+end note
+
+note bottom of triggers
+  Остаток материала и история статусов
+  поддерживаются БД, а не кодом клиента.
+end note
+
+@enduml

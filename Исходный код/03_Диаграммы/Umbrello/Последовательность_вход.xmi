@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<XMI verified="false" xmi.version="1.2" timestamp="2026-12-07T12:00:00" xmlns:UML="http://schema.omg.org/spec/UML/1.3">
+ <XMI.header>
+  <XMI.documentation>
+   <XMI.exporter>umbrello uml modeller http://umbrello.kde.org</XMI.exporter>
+   <XMI.exporterVersion>2.35.0</XMI.exporterVersion>
+   <XMI.exporterEncoding>UnicodeUTF8</XMI.exporterEncoding>
+  </XMI.documentation>
+  <XMI.metamodel xmi.version="1.3" href="UML.xml" xmi.name="UML"/>
+ </XMI.header>
+ <XMI.content>
+  <UML:Model isSpecification="false" isAbstract="false" isLeaf="false" xmi.id="m1" isRoot="false" name="UML Model">
+   <UML:Namespace.ownedElement>
+    <UML:Stereotype visibility="public" isSpecification="false" namespace="m1" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="folder" name="folder"/>
+    <UML:Stereotype visibility="public" isSpecification="false" namespace="m1" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="datatype" name="datatype"/>
+    <UML:Model stereotype="folder" visibility="public" isSpecification="false" namespace="m1" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="Logical_View" name="Logical View">
+     <UML:Namespace.ownedElement>
+      <UML:Object visibility="public" isSpecification="false" namespace="Logical_View" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="obj_user" name="Пользователь"/>
+      <UML:Object visibility="public" isSpecification="false" namespace="Logical_View" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="obj_ui" name="LoginWindow"/>
+      <UML:Object visibility="public" isSpecification="false" namespace="Logical_View" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="obj_ph" name="PasswordHasher"/>
+      <UML:Object visibility="public" isSpecification="false" namespace="Logical_View" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="obj_db" name="PostgreSQL"/>
+      <UML:Object visibility="public" isSpecification="false" namespace="Logical_View" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="obj_session" name="Session"/>
+      <UML:Object visibility="public" isSpecification="false" namespace="Logical_View" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="obj_main" name="MainWindow"/>
+     </UML:Namespace.ownedElement>
+     <XMI.extension xmi.extender="umbrello">
+      <diagrams>
+       <diagram showopsig="1" linecolor="#7a5230" snapx="25" showattribassocs="1" snapy="25" linewidth="1" showattsig="1" textcolor="#000000" isopen="1" showpackage="1" showpubliconly="0" showstereotype="0" name="Вход в систему" font="Sans Serif,9,-1,0,50,0,0,0,0,0" canvasheight="650" canvaswidth="1550" localid="-1" snapcsgrid="0" showgrid="1" showops="1" griddotcolor="#d3d3d3" backgroundcolor="#ffffff" usefillcolor="1" fillcolor="#fff8e7" zoom="100" xmi.id="dgm_seq_login" documentation="Последовательность входа в систему" showscope="1" snapgrid="1" showatts="1" type="3">
+        <widgets>
+         <objectwidget linecolor="#7a5230" usesdiagramfillcolor="0" linewidth="1" textcolor="#000000" usesdiagramusefillcolor="0" x="40" decon="0" showstereotype="0" y="20" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="lw_user" width="70" isinstance="0" multipleinstance="0" usefillcolor="1" fillcolor="#e8d5b5" xmi.id="obj_user" height="70" drawasactor="1"/>
+         <objectwidget linecolor="#7a5230" usesdiagramfillcolor="0" linewidth="1" textcolor="#000000" usesdiagramusefillcolor="0" x="230" decon="0" showstereotype="0" y="20" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="lw_ui" width="130" isinstance="0" multipleinstance="0" usefillcolor="1" fillcolor="#fff8e7" xmi.id="obj_ui" height="40" drawasactor="0"/>
+         <objectwidget linecolor="#7a5230" usesdiagramfillcolor="0" linewidth="1" textcolor="#000000" usesdiagramusefillcolor="0" x="430" decon="0" showstereotype="0" y="20" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="lw_ph" width="130" isinstance="0" multipleinstance="0" usefillcolor="1" fillcolor="#fff8e7" xmi.id="obj_ph" height="40" drawasactor="0"/>
+         <objectwidget linecolor="#7a5230" usesdiagramfillcolor="0" linewidth="1" textcolor="#000000" usesdiagramusefillcolor="0" x="630" decon="0" showstereotype="0" y="20" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="lw_db" width="130" isinstance="0" multipleinstance="0" usefillcolor="1" fillcolor="#e8f0e3" xmi.id="obj_db" height="40" drawasactor="0"/>
+         <objectwidget linecolor="#7a5230" usesdiagramfillcolor="0" linewidth="1" textcolor="#000000" usesdiagramusefillcolor="0" x="830" decon="0" showstereotype="0" y="20" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="lw_session" width="130" isinstance="0" multipleinstance="0" usefillcolor="1" fillcolor="#fff8e7" xmi.id="obj_session" height="40" drawasactor="0"/>
+         <objectwidget linecolor="#7a5230" usesdiagramfillcolor="0" linewidth="1" textcolor="#000000" usesdiagramusefillcolor="0" x="1030" decon="0" showstereotype="0" y="20" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="lw_main" width="130" isinstance="0" multipleinstance="0" usefillcolor="1" fillcolor="#fff8e7" xmi.id="obj_main" height="40" drawasactor="0"/>
+         <notewidget width="300" showstereotype="0" x="1200" noteType="0" usesdiagramusefillcolor="0" y="40" usesdiagramfillcolor="0" isinstance="0" fillcolor="#fff4d6" height="90" linecolor="#c9a227" xmi.id="note_ph" textcolor="#000000" usefillcolor="1" linewidth="1" font="Sans Serif,9,-1,0,50,0,0,0,0,0" text="Пароль не сравнивается в C#.&#10;В БД хранится bcrypt-хеш,&#10;проверка идёт на сервере."/>
+         <notewidget width="300" showstereotype="0" x="1200" noteType="0" usesdiagramusefillcolor="0" y="300" usesdiagramfillcolor="0" isinstance="0" fillcolor="#fff4d6" height="140" linecolor="#c9a227" xmi.id="note_alt" textcolor="#000000" usefillcolor="1" linewidth="1" font="Sans Serif,9,-1,0,50,0,0,0,0,0" text="alt: пароль верный — загрузка&#10;пользователя, установка Session,&#10;показ MainWindow, закрытие LoginWindow.&#10;else: пароль неверный — сообщение&#10;«Неверный логин или пароль»."/>
+        </widgets>
+        <messages>
+         <messagewidget xmi.id="msg1" x="75" y="100" width="220" height="20" linecolor="#7a5230" linewidth="1" fillcolor="none" usefillcolor="0" textcolor="#000000" font="Sans Serif,9,-1,5,50,0,0,0,0,0" isinstance="0" showstereotype="0" widgetaid="lw_user" widgetbid="lw_ui" operation="логин, пароль" sequencemessagetype="1000" textid="ft_msg1">
+          <linepath>
+           <startpoint startx="75" starty="100"/>
+           <endpoint endx="295" endy="100"/>
+          </linepath>
+          <floatingtext linecolor="none" usesdiagramfillcolor="1" linewidth="none" textcolor="#000000" usesdiagramusefillcolor="1" x="85" y="80" text="логин, пароль" font="Sans Serif,9,-1,5,50,0,0,0,0,0" pretext="" role="704" width="90" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="ft_msg1" height="20"/>
+         </messagewidget>
+         <messagewidget xmi.id="msg2" x="295" y="140" width="200" height="20" linecolor="#7a5230" linewidth="1" fillcolor="none" usefillcolor="0" textcolor="#000000" font="Sans Serif,9,-1,5,50,0,0,0,0,0" isinstance="0" showstereotype="0" widgetaid="lw_ui" widgetbid="lw_ph" operation="Verify(login, password)" sequencemessagetype="1000" textid="ft_msg2">
+          <linepath>
+           <startpoint startx="295" starty="140"/>
+           <endpoint endx="495" endy="140"/>
+          </linepath>
+          <floatingtext linecolor="none" usesdiagramfillcolor="1" linewidth="none" textcolor="#000000" usesdiagramusefillcolor="1" x="305" y="120" text="Verify(login, password)" font="Sans Serif,9,-1,5,50,0,0,0,0,0" pretext="" role="704" width="130" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="ft_msg2" height="20"/>
+         </messagewidget>
+         <messagewidget xmi.id="msg3" x="495" y="180" width="200" height="20" linecolor="#7a5230" linewidth="1" fillcolor="none" usefillcolor="0" textcolor="#000000" font="Sans Serif,9,-1,5,50,0,0,0,0,0" isinstance="0" showstereotype="0" widgetaid="lw_ph" widgetbid="lw_db" operation="SELECT count(*) WHERE login = @l AND password_hash = crypt(@p, password_hash)" sequencemessagetype="1000" textid="ft_msg3">
+          <linepath>
+           <startpoint startx="495" starty="180"/>
+           <endpoint endx="695" endy="180"/>
+          </linepath>
+          <floatingtext linecolor="none" usesdiagramfillcolor="1" linewidth="none" textcolor="#000000" usesdiagramusefillcolor="1" x="505" y="160" text="SELECT count(*) WHERE login = @l AND password_hash = crypt(@p, password_hash)" font="Sans Serif,9,-1,5,50,0,0,0,0,0" pretext="" role="704" width="380" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="ft_msg3" height="20"/>
+         </messagewidget>
+         <messagewidget xmi.id="msg4" x="495" y="220" width="200" height="8" linecolor="#7a5230" linewidth="1" fillcolor="none" usefillcolor="0" textcolor="#000000" font="Sans Serif,9,-1,5,50,0,0,0,0,0" isinstance="0" showstereotype="0" widgetaid="lw_db" widgetbid="lw_ph" operation="0 или 1" sequencemessagetype="1001" textid="ft_msg4">
+          <linepath>
+           <startpoint startx="695" starty="220"/>
+           <endpoint endx="495" endy="220"/>
+          </linepath>
+          <floatingtext linecolor="none" usesdiagramfillcolor="1" linewidth="none" textcolor="#000000" usesdiagramusefillcolor="1" x="505" y="200" text="0 или 1" font="Sans Serif,9,-1,5,50,0,0,0,0,0" pretext="" role="704" width="50" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="ft_msg4" height="20"/>
+         </messagewidget>
+         <messagewidget xmi.id="msg5" x="295" y="260" width="200" height="8" linecolor="#7a5230" linewidth="1" fillcolor="none" usefillcolor="0" textcolor="#000000" font="Sans Serif,9,-1,5,50,0,0,0,0,0" isinstance="0" showstereotype="0" widgetaid="lw_ph" widgetbid="lw_ui" operation="результат" sequencemessagetype="1001" textid="ft_msg5">
+          <linepath>
+           <startpoint startx="495" starty="260"/>
+           <endpoint endx="295" endy="260"/>
+          </linepath>
+          <floatingtext linecolor="none" usesdiagramfillcolor="1" linewidth="none" textcolor="#000000" usesdiagramusefillcolor="1" x="305" y="240" text="результат" font="Sans Serif,9,-1,5,50,0,0,0,0,0" pretext="" role="704" width="60" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="ft_msg5" height="20"/>
+         </messagewidget>
+         <messagewidget xmi.id="msg6" x="295" y="320" width="400" height="20" linecolor="#7a5230" linewidth="1" fillcolor="none" usefillcolor="0" textcolor="#000000" font="Sans Serif,9,-1,5,50,0,0,0,0,0" isinstance="0" showstereotype="0" widgetaid="lw_ui" widgetbid="lw_db" operation="SELECT пользователь + роль" sequencemessagetype="1000" textid="ft_msg6">
+          <linepath>
+           <startpoint startx="295" starty="320"/>
+           <endpoint endx="695" endy="320"/>
+          </linepath>
+          <floatingtext linecolor="none" usesdiagramfillcolor="1" linewidth="none" textcolor="#000000" usesdiagramusefillcolor="1" x="305" y="300" text="SELECT пользователь + роль" font="Sans Serif,9,-1,5,50,0,0,0,0,0" pretext="" role="704" width="170" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="ft_msg6" height="20"/>
+         </messagewidget>
+         <messagewidget xmi.id="msg7" x="295" y="360" width="400" height="8" linecolor="#7a5230" linewidth="1" fillcolor="none" usefillcolor="0" textcolor="#000000" font="Sans Serif,9,-1,5,50,0,0,0,0,0" isinstance="0" showstereotype="0" widgetaid="lw_db" widgetbid="lw_ui" operation="user" sequencemessagetype="1001" textid="ft_msg7">
+          <linepath>
+           <startpoint startx="695" starty="360"/>
+           <endpoint endx="295" endy="360"/>
+          </linepath>
+          <floatingtext linecolor="none" usesdiagramfillcolor="1" linewidth="none" textcolor="#000000" usesdiagramusefillcolor="1" x="305" y="340" text="user" font="Sans Serif,9,-1,5,50,0,0,0,0,0" pretext="" role="704" width="40" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="ft_msg7" height="20"/>
+         </messagewidget>
+         <messagewidget xmi.id="msg8" x="295" y="400" width="600" height="20" linecolor="#7a5230" linewidth="1" fillcolor="none" usefillcolor="0" textcolor="#000000" font="Sans Serif,9,-1,5,50,0,0,0,0,0" isinstance="0" showstereotype="0" widgetaid="lw_ui" widgetbid="lw_session" operation="CurrentUser = user" sequencemessagetype="1000" textid="ft_msg8">
+          <linepath>
+           <startpoint startx="295" starty="400"/>
+           <endpoint endx="895" endy="400"/>
+          </linepath>
+          <floatingtext linecolor="none" usesdiagramfillcolor="1" linewidth="none" textcolor="#000000" usesdiagramusefillcolor="1" x="305" y="380" text="CurrentUser = user" font="Sans Serif,9,-1,5,50,0,0,0,0,0" pretext="" role="704" width="120" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="ft_msg8" height="20"/>
+         </messagewidget>
+         <messagewidget xmi.id="msg9" x="295" y="440" width="800" height="20" linecolor="#7a5230" linewidth="1" fillcolor="none" usefillcolor="0" textcolor="#000000" font="Sans Serif,9,-1,5,50,0,0,0,0,0" isinstance="0" showstereotype="0" widgetaid="lw_ui" widgetbid="lw_main" operation="Show()" sequencemessagetype="1000" textid="ft_msg9">
+          <linepath>
+           <startpoint startx="295" starty="440"/>
+           <endpoint endx="1095" endy="440"/>
+          </linepath>
+          <floatingtext linecolor="none" usesdiagramfillcolor="1" linewidth="none" textcolor="#000000" usesdiagramusefillcolor="1" x="305" y="420" text="Show()" font="Sans Serif,9,-1,5,50,0,0,0,0,0" pretext="" role="704" width="50" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="ft_msg9" height="20"/>
+         </messagewidget>
+         <messagewidget xmi.id="msg10" x="295" y="480" width="50" height="20" linecolor="#7a5230" linewidth="1" fillcolor="none" usefillcolor="0" textcolor="#000000" font="Sans Serif,9,-1,5,50,0,0,0,0,0" isinstance="0" showstereotype="0" widgetaid="lw_ui" widgetbid="lw_ui" operation="Close()" sequencemessagetype="1000" textid="ft_msg10">
+          <linepath>
+           <startpoint startx="295" starty="480"/>
+           <endpoint endx="345" endy="480"/>
+          </linepath>
+          <floatingtext linecolor="none" usesdiagramfillcolor="1" linewidth="none" textcolor="#000000" usesdiagramusefillcolor="1" x="305" y="460" text="Close()" font="Sans Serif,9,-1,5,50,0,0,0,0,0" pretext="" role="705" width="50" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="ft_msg10" height="20"/>
+         </messagewidget>
+         <messagewidget xmi.id="msg11" x="75" y="540" width="220" height="8" linecolor="#7a5230" linewidth="1" fillcolor="none" usefillcolor="0" textcolor="#000000" font="Sans Serif,9,-1,5,50,0,0,0,0,0" isinstance="0" showstereotype="0" widgetaid="lw_ui" widgetbid="lw_user" operation="«Неверный логин или пароль»" sequencemessagetype="1001" textid="ft_msg11">
+          <linepath>
+           <startpoint startx="295" starty="540"/>
+           <endpoint endx="75" endy="540"/>
+          </linepath>
+          <floatingtext linecolor="none" usesdiagramfillcolor="1" linewidth="none" textcolor="#000000" usesdiagramusefillcolor="1" x="85" y="520" text="«Неверный логин или пароль»" font="Sans Serif,9,-1,5,50,0,0,0,0,0" pretext="" role="704" width="180" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="ft_msg11" height="20"/>
+         </messagewidget>
+        </messages>
+        <associations/>
+       </diagram>
+      </diagrams>
+     </XMI.extension>
+    </UML:Model>
+    <UML:Model stereotype="folder" visibility="public" isSpecification="false" namespace="m1" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="Use_Case_View" name="Use Case View">
+     <UML:Namespace.ownedElement/>
+    </UML:Model>
+    <UML:Model stereotype="folder" visibility="public" isSpecification="false" namespace="m1" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="Component_View" name="Component View">
+     <UML:Namespace.ownedElement/>
+    </UML:Model>
+    <UML:Model stereotype="folder" visibility="public" isSpecification="false" namespace="m1" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="Deployment_View" name="Deployment View">
+     <UML:Namespace.ownedElement/>
+    </UML:Model>
+    <UML:Model stereotype="folder" visibility="public" isSpecification="false" namespace="m1" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="Entity_Relationship_Model" name="Entity Relationship Model">
+     <UML:Namespace.ownedElement/>
+    </UML:Model>
+   </UML:Namespace.ownedElement>
+  </UML:Model>
+ </XMI.content>
+ <XMI.extensions xmi.extender="umbrello">
+  <docsettings viewid="dgm_seq_login" uniqueid="note_ph" documentation=""/>
+  <listview>
+   <listitem open="1" type="800" id="Views">
+    <listitem open="1" type="802" id="Use Case View"/>
+    <listitem open="1" type="836" id="Entity Relationship Model"/>
+    <listitem open="1" type="821" id="Component View"/>
+    <listitem open="1" type="801" id="Logical View">
+     <listitem open="1" type="810" id="dgm_seq_login" label="Вход в систему"/>
+     <listitem open="0" type="813" id="obj_user"/>
+     <listitem open="0" type="813" id="obj_ui"/>
+     <listitem open="0" type="813" id="obj_ph"/>
+     <listitem open="0" type="813" id="obj_db"/>
+     <listitem open="0" type="813" id="obj_session"/>
+     <listitem open="0" type="813" id="obj_main"/>
+    </listitem>
+    <listitem open="1" type="827" id="Deployment View"/>
+   </listitem>
+  </listview>
+  <codegeneration>
+   <codegenerator language="C++"/>
+  </codegeneration>
+ </XMI.extensions>
+</XMI>

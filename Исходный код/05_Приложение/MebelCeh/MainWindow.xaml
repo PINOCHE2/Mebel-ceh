@@ -1,0 +1,81 @@
+﻿<Window x:Class="MebelCeh.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Мебельный цех — учёт заказов"
+        Height="840" Width="1320"
+        MinHeight="680" MinWidth="1120"
+        WindowStartupLocation="CenterScreen">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="250"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+        <!-- Боковое меню -->
+        <Border Grid.Column="0" Background="{StaticResource AccentDark}">
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="*"/>
+                    <RowDefinition Height="Auto"/>
+                </Grid.RowDefinitions>
+
+                <StackPanel Margin="22,26,22,18">
+                    <TextBlock Text="МЕБЕЛЬНЫЙ ЦЕХ" Foreground="#FFF9F0"
+                               FontSize="17" FontWeight="Bold"/>
+                    <TextBlock Text="учёт заказов" Foreground="#C8B18F" FontSize="12" Margin="0,4,0,0"/>
+                </StackPanel>
+
+                <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto">
+                    <StackPanel>
+                        <Button x:Name="NavDashboard" Style="{StaticResource NavBtn}" Tag="dashboard"
+                                Content="Дашборд" Click="Nav_Click"/>
+                        <Button x:Name="NavOrders" Style="{StaticResource NavBtn}" Tag="orders"
+                                Content="Заказы" Click="Nav_Click"/>
+                        <Button x:Name="NavClients" Style="{StaticResource NavBtn}" Tag="clients"
+                                Content="Клиенты" Click="Nav_Click"/>
+                        <Button x:Name="NavProducts" Style="{StaticResource NavBtn}" Tag="products"
+                                Content="Изделия" Click="Nav_Click"/>
+                        <Button x:Name="NavMaterials" Style="{StaticResource NavBtn}" Tag="materials"
+                                Content="Склад" Click="Nav_Click"/>
+                        <Button x:Name="NavReports" Style="{StaticResource NavBtn}" Tag="reports"
+                                Content="Отчёты" Click="Nav_Click"/>
+                        <Button x:Name="NavUsers" Style="{StaticResource NavBtn}" Tag="users"
+                                Content="Пользователи" Click="Nav_Click"/>
+                    </StackPanel>
+                </ScrollViewer>
+
+                <Border Grid.Row="2" BorderBrush="#7A5533" BorderThickness="0,1,0,0" Padding="18,14">
+                    <StackPanel>
+                        <TextBlock x:Name="UserNameText" Foreground="#FFF9F0" FontWeight="SemiBold"/>
+                        <TextBlock x:Name="UserRoleText" Foreground="#C8B18F" FontSize="12" Margin="0,2,0,8"/>
+                        <Button Content="Выйти" Style="{StaticResource NavBtn}" Margin="0"
+                                Padding="0,6" Click="Logout_Click"/>
+                    </StackPanel>
+                </Border>
+            </Grid>
+        </Border>
+
+        <!-- Контент -->
+        <Grid Grid.Column="1">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="72"/>
+                <RowDefinition Height="*"/>
+            </Grid.RowDefinitions>
+
+            <Border Background="White" BorderBrush="{StaticResource Line}" BorderThickness="0,0,0,1">
+                <Grid Margin="28,0">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="Auto"/>
+                    </Grid.ColumnDefinitions>
+                    <TextBlock x:Name="PageTitle" Style="{StaticResource H1}" VerticalAlignment="Center"/>
+                    <TextBlock x:Name="TodayText" Grid.Column="1" Style="{StaticResource Muted}"
+                               VerticalAlignment="Center"/>
+                </Grid>
+            </Border>
+
+            <ContentControl x:Name="ContentHost" Grid.Row="1" Margin="24"/>
+        </Grid>
+    </Grid>
+</Window>

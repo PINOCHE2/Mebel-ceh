@@ -1,0 +1,70 @@
+@startuml Навигация_приложения
+skinparam backgroundColor #FFFFFF
+skinparam shadowing false
+skinparam defaultFontName "Segoe UI"
+skinparam defaultFontSize 12
+skinparam ArrowColor #7A5230
+skinparam rectangle {
+  BackgroundColor #FFF8E7
+  BorderColor #7A5230
+  FontColor #2B1B0E
+}
+skinparam note {
+  BackgroundColor #FFF4D6
+  BorderColor #C9A227
+}
+
+title Навигация и роли
+
+rectangle "Окно входа\nLoginWindow" as login
+rectangle "Главное окно\nMainWindow" as main
+
+rectangle "Дашборд\nDashboardPage" as dash
+rectangle "Заказы\nOrdersPage" as orders
+rectangle "Клиенты\nClientsPage" as clients
+rectangle "Изделия\nProductsPage" as products
+rectangle "Склад\nMaterialsPage" as materials
+rectangle "Отчёты\nReportsPage" as reports
+rectangle "Пользователи\nUsersPage" as users
+
+rectangle "Карточка заказа\nOrderEditWindow" as orderEdit
+rectangle "Оплата\nPaymentWindow" as payment
+rectangle "Клиент\nClientEditWindow" as clientEdit
+rectangle "Изделие\nProductEditWindow" as productEdit
+rectangle "Материал\nMaterialEditWindow" as materialEdit
+rectangle "Движение\nMovementWindow" as movement
+rectangle "Пользователь\nUserEditWindow" as userEdit
+
+login --> main : успешный вход
+main --> dash
+main --> orders
+main --> clients
+main --> products
+main --> materials
+main --> reports
+main --> users
+
+orders --> orderEdit : создать / изменить
+orders --> payment : оплатить
+clients --> clientEdit : создать / изменить
+products --> productEdit : создать / изменить
+materials --> materialEdit : изменить
+materials --> movement : приход / расход
+users --> userEdit : создать / изменить
+
+note right of users
+  Виден только администратору.
+end note
+
+note bottom of orders
+  Менеджер и админ: полный доступ.
+  Мастер: только свои заказы,
+  смена производственного статуса.
+end note
+
+note bottom of clients
+  Менеджер и админ.
+  Мастер не видит раздел.
+end note
+
+@enduml

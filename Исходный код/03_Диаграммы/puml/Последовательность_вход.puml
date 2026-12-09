@@ -1,0 +1,47 @@
+@startuml Последовательность_вход
+skinparam backgroundColor #FFFFFF
+skinparam shadowing false
+skinparam defaultFontName "Segoe UI"
+skinparam defaultFontSize 12
+skinparam ArrowColor #7A5230
+skinparam sequence {
+  ArrowColor #7A5230
+  LifeLineBorderColor #7A5230
+  ParticipantBackgroundColor #FFF8E7
+  ParticipantBorderColor #7A5230
+  ActorBackgroundColor #E8D5B5
+  ActorBorderColor #7A5230
+}
+
+title Вход в систему
+
+actor "Пользователь" as user
+participant "LoginWindow" as ui
+participant "PasswordHasher" as ph
+database "PostgreSQL" as db
+participant "Session" as session
+participant "MainWindow" as main
+
+user -> ui : логин, пароль
+ui -> ph : Verify(login, password)
+ph -> db : SELECT count(*)\nWHERE login = @l\nAND password_hash = crypt(@p, password_hash)
+db --> ph : 0 или 1
+ph --> ui : результат
+
+alt пароль верный
+  ui -> db : SELECT пользователь + роль
+  db --> ui : user
+  ui -> session : CurrentUser = user
+  ui -> main : Show()
+  ui -> ui : Close()
+else пароль неверный
+  ui -> user : «Неверный логин или пароль»
+end
+
+note right of ph
+  Пароль не сравнивается в C#.
+  В БД хранится bcrypt-хеш,
+  проверка идёт на сервере.
+end note
+
+@enduml

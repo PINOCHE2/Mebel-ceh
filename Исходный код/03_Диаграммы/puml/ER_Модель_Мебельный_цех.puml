@@ -1,0 +1,129 @@
+@startuml ER_Модель_Мебельный_цех
+' ============================================================
+'  ER-диаграмма ИС «Мебельный цех» (нотация Crow's Foot)
+'  Рендер: java -jar tools/bin/plantuml.jar -tpng ...
+' ============================================================
+skinparam backgroundColor #FFFFFF
+skinparam shadowing false
+skinparam linetype ortho
+skinparam roundcorner 6
+skinparam defaultFontName "Segoe UI"
+skinparam defaultFontSize 11
+skinparam entity {
+  BackgroundColor #FFF8E7
+  BorderColor #7A5230
+  HeaderBackgroundColor #E8D5B5
+  FontColor #2B1B0E
+}
+skinparam arrowColor #7A5230
+hide circle
+hide empty members
+
+title ER-модель данных ИС «Мебельный цех»
+
+entity "users\nПользователи" as users {
+  * user_id : integer <<PK>>
+  --
+  full_name : varchar(120)
+  login : varchar(50) <<UQ>>
+  password_hash : text
+  role : varchar(10)
+}
+
+entity "clients\nКлиенты" as clients {
+  * client_id : integer <<PK>>
+  --
+  name : varchar(150)
+  phone : varchar(20) <<UQ>>
+  email : varchar(100)
+  address : varchar(250)
+}
+
+entity "products\nИзделия" as products {
+  * product_id : integer <<PK>>
+  --
+  name : varchar(120)
+  category : varchar(60)
+  base_price : numeric(12,2)
+  labor_hours : numeric(6,2)
+}
+
+entity "materials\nМатериалы" as materials {
+  * material_id : integer <<PK>>
+  --
+  name : varchar(120)
+  unit : varchar(10)
+  price : numeric(12,2)
+  stock_qty : numeric(12,3)
+  min_stock : numeric(12,3)
+}
+
+entity "product_materials\nСпецификация изделия" as product_materials {
+  * product_id : integer <<PK,FK>>
+  * material_id : integer <<PK,FK>>
+  --
+  qty_per_unit : numeric(12,3)
+}
+
+entity "orders\nЗаказы" as orders {
+  * order_id : integer <<PK>>
+  --
+  order_number : varchar(20) <<UQ>>
+  client_id : integer <<FK>>
+  master_id : integer <<FK>>
+  status : varchar(20)
+  created_at : timestamptz
+  due_date : date
+}
+
+entity "order_items\nПозиции заказа" as order_items {
+  * order_item_id : integer <<PK>>
+  --
+  order_id : integer <<FK>>
+  product_id : integer <<FK>>
+  quantity : integer
+  unit_price : numeric(12,2)
+}
+
+entity "payments\nПлатежи" as payments {
+  * payment_id : integer <<PK>>
+  --
+  order_id : integer <<FK>>
+  paid_at : timestamptz
+  amount : numeric(12,2)
+}
+
+entity "material_movements\nДвижение материалов" as movements {
+  * movement_id : bigint <<PK>>
+  --
+  material_id : integer <<FK>>
+  movement_type : varchar(10)
+  quantity : numeric(12,3)
+  moved_at : timestamptz
+}
+
+entity "order_status_history\nИстория статусов" as history {
+  * history_id : bigint <<PK>>
+  --
+  order_id : integer <<FK>>
+  status : varchar(20)
+  changed_at : timestamptz
+}
+
+users ||--o{ orders : "мастер"
+clients ||--o{ orders : "заказчик"
+products ||--o{ product_materials : "состав"
+materials ||--o{ product_materials : "расход"
+products ||--o{ order_items : "изделие"
+orders ||--|{ order_items : "позиции"
+orders ||--o{ payments : "оплата"
+materials ||--o{ movements : "движение"
+orders ||--o{ history : "история"
+
+note bottom of orders
+  Сумма, оплата и долг заказа считаются
+  в представлении v_order_summary
+  (order_items + payments)
+end note
+
+@enduml

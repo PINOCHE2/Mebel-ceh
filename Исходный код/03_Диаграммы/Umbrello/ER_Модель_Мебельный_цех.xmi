@@ -1,0 +1,369 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<XMI verified="false" xmi.version="1.2" timestamp="2026-12-07T12:37:56" xmlns:UML="http://schema.omg.org/spec/UML/1.3">
+ <XMI.header>
+  <XMI.documentation>
+   <XMI.exporter>umbrello uml modeller http://umbrello.kde.org</XMI.exporter>
+   <XMI.exporterVersion>1.6.10</XMI.exporterVersion>
+   <XMI.exporterEncoding>UnicodeUTF8</XMI.exporterEncoding>
+  </XMI.documentation>
+  <XMI.metamodel xmi.version="1.3" href="UML.xml" xmi.name="UML"/>
+ </XMI.header>
+ <XMI.content>
+  <UML:Model isSpecification="false" isAbstract="false" isLeaf="false" xmi.id="m1" isRoot="false" name="UML Model">
+   <UML:Namespace.ownedElement>
+    <UML:Stereotype visibility="public" isSpecification="false" namespace="m1" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="folder" name="folder"/>
+    <UML:Stereotype visibility="public" isSpecification="false" namespace="m1" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="datatype" name="datatype"/>
+    <UML:Model stereotype="folder" visibility="public" isSpecification="false" namespace="m1" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="Logical_View" name="Logical View">
+     <UML:Namespace.ownedElement>
+      <UML:Package stereotype="folder" visibility="public" isSpecification="false" namespace="Logical_View" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="Datatypes" name="Datatypes">
+       <UML:Namespace.ownedElement>
+        <UML:DataType stereotype="datatype" visibility="public" isSpecification="false" namespace="Datatypes" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="ierCihHTolzk" name="undef"/>
+        <UML:DataType stereotype="datatype" visibility="public" isSpecification="false" namespace="Datatypes" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="euMpI5vPpRow" name="int"/>
+        <UML:DataType stereotype="datatype" visibility="public" isSpecification="false" namespace="Datatypes" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="kd5ASEmkRj7N" name="char"/>
+        <UML:DataType stereotype="datatype" visibility="public" isSpecification="false" namespace="Datatypes" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="UPtGFAiO57mx" name="bool"/>
+        <UML:DataType stereotype="datatype" visibility="public" isSpecification="false" namespace="Datatypes" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="PZOiQwlTWbJF" name="float"/>
+        <UML:DataType stereotype="datatype" visibility="public" isSpecification="false" namespace="Datatypes" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="jTt82QMTmCIg" name="double"/>
+        <UML:DataType stereotype="datatype" visibility="public" isSpecification="false" namespace="Datatypes" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="GAavynt1YOF0" name="short"/>
+        <UML:DataType stereotype="datatype" visibility="public" isSpecification="false" namespace="Datatypes" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="x7pVyiVZQAmO" name="long"/>
+        <UML:DataType stereotype="datatype" visibility="public" isSpecification="false" namespace="Datatypes" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="Ry2HJbXDDKRs" name="unsigned int"/>
+        <UML:DataType stereotype="datatype" visibility="public" isSpecification="false" namespace="Datatypes" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="CMwE8cQDdR9i" name="unsigned short"/>
+        <UML:DataType stereotype="datatype" visibility="public" isSpecification="false" namespace="Datatypes" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="ZCBceSZHQnzw" name="unsigned long"/>
+        <UML:DataType stereotype="datatype" visibility="public" isSpecification="false" namespace="Datatypes" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="I3Knjw3ggErU" name="string"/>
+       </UML:Namespace.ownedElement>
+      </UML:Package>
+     </UML:Namespace.ownedElement>
+    </UML:Model>
+    <UML:Model stereotype="folder" visibility="public" isSpecification="false" namespace="m1" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="Use_Case_View" name="Use Case View">
+     <UML:Namespace.ownedElement/>
+    </UML:Model>
+    <UML:Model stereotype="folder" visibility="public" isSpecification="false" namespace="m1" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="Component_View" name="Component View">
+     <UML:Namespace.ownedElement/>
+    </UML:Model>
+    <UML:Model stereotype="folder" visibility="public" isSpecification="false" namespace="m1" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="Deployment_View" name="Deployment View">
+     <UML:Namespace.ownedElement/>
+    </UML:Model>
+    <UML:Model stereotype="folder" visibility="public" isSpecification="false" namespace="m1" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="Entity_Relationship_Model" name="Entity Relationship Model">
+     <UML:Namespace.ownedElement>
+      <UML:Entity visibility="public" isSpecification="false" namespace="Entity_Relationship_Model" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="ent_users" name="users">
+       <UML:EntityAttribute visibility="public" values="" isSpecification="false" namespace="ent_users" allow_null="0" isAbstract="false" isLeaf="false" attributes="" auto_increment="1" isRoot="false" xmi.id="ent_users_a1" type="ierCihHTolzk" dbindex_type="1101" initialValue="" name="user_id   "/>
+       <UML:EntityAttribute visibility="public" values="" isSpecification="false" namespace="ent_users" allow_null="0" isAbstract="false" isLeaf="false" attributes="" auto_increment="0" isRoot="false" xmi.id="ent_users_a2" type="ierCihHTolzk" dbindex_type="1100" initialValue="" name="full_name   "/>
+       <UML:EntityAttribute visibility="public" values="" isSpecification="false" namespace="ent_users" allow_null="0" isAbstract="false" isLeaf="false" attributes="" auto_increment="0" isRoot="false" xmi.id="ent_users_a3" type="ierCihHTolzk" dbindex_type="1100" initialValue="" name="login   "/>
+       <UML:EntityAttribute visibility="public" values="" isSpecification="false" namespace="ent_users" allow_null="0" isAbstract="false" isLeaf="false" attributes="" auto_increment="0" isRoot="false" xmi.id="ent_users_a4" type="ierCihHTolzk" dbindex_type="1100" initialValue="" name="password_hash   "/>
+       <UML:EntityAttribute visibility="public" values="" isSpecification="false" namespace="ent_users" allow_null="0" isAbstract="false" isLeaf="false" attributes="" auto_increment="0" isRoot="false" xmi.id="ent_users_a5" type="ierCihHTolzk" dbindex_type="1100" initialValue="" name="role   "/>
+      </UML:Entity>
+      <UML:Entity visibility="public" isSpecification="false" namespace="Entity_Relationship_Model" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="ent_clients" name="clients">
+       <UML:EntityAttribute visibility="public" values="" isSpecification="false" namespace="ent_clients" allow_null="0" isAbstract="false" isLeaf="false" attributes="" auto_increment="1" isRoot="false" xmi.id="ent_clients_a1" type="ierCihHTolzk" dbindex_type="1101" initialValue="" name="client_id   "/>
+       <UML:EntityAttribute visibility="public" values="" isSpecification="false" namespace="ent_clients" allow_null="0" isAbstract="false" isLeaf="false" attributes="" auto_increment="0" isRoot="false" xmi.id="ent_clients_a2" type="ierCihHTolzk" dbindex_type="1100" initialValue="" name="name   "/>
+       <UML:EntityAttribute visibility="public" values="" isSpecification="false" namespace="ent_clients" allow_null="0" isAbstract="false" isLeaf="false" attributes="" auto_increment="0" isRoot="false" xmi.id="ent_clients_a3" type="ierCihHTolzk" dbindex_type="1100" initialValue="" name="phone   "/>
+       <UML:EntityAttribute visibility="public" values="" isSpecification="false" namespace="ent_clients" allow_null="0" isAbstract="false" isLeaf="false" attributes="" auto_increment="0" isRoot="false" xmi.id="ent_clients_a4" type="ierCihHTolzk" dbindex_type="1100" initialValue="" name="email   "/>
+       <UML:EntityAttribute visibility="public" values="" isSpecification="false" namespace="ent_clients" allow_null="0" isAbstract="false" isLeaf="false" attributes="" auto_increment="0" isRoot="false" xmi.id="ent_clients_a5" type="ierCihHTolzk" dbindex_type="1100" initialValue="" name="address   "/>
+      </UML:Entity>
+      <UML:Entity visibility="public" isSpecification="false" namespace="Entity_Relationship_Model" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="ent_products" name="products">
+       <UML:EntityAttribute visibility="public" values="" isSpecification="false" namespace="ent_products" allow_null="0" isAbstract="false" isLeaf="false" attributes="" auto_increment="1" isRoot="false" xmi.id="ent_products_a1" type="ierCihHTolzk" dbindex_type="1101" initialValue="" name="product_id   "/>
+       <UML:EntityAttribute visibility="public" values="" isSpecification="false" namespace="ent_products" allow_null="0" isAbstract="false" isLeaf="false" attributes="" auto_increment="0" isRoot="false" xmi.id="ent_products_a2" type="ierCihHTolzk" dbindex_type="1100" initialValue="" name="name   "/>
+       <UML:EntityAttribute visibility="public" values="" isSpecification="false" namespace="ent_products" allow_null="0" isAbstract="false" isLeaf="false" attributes="" auto_increment="0" isRoot="false" xmi.id="ent_products_a3" type="ierCihHTolzk" dbindex_type="1100" initialValue="" name="category   "/>
+       <UML:EntityAttribute visibility="public" values="" isSpecification="false" namespace="ent_products" allow_null="0" isAbstract="false" isLeaf="false" attributes="" auto_increment="0" isRoot="false" xmi.id="ent_products_a4" type="ierCihHTolzk" dbindex_type="1100" initialValue="" name="base_price   "/>
+       <UML:EntityAttribute visibility="public" values="" isSpecification="false" namespace="ent_products" allow_null="0" isAbstract="false" isLeaf="false" attributes="" auto_increment="0" isRoot="false" xmi.id="ent_products_a5" type="ierCihHTolzk" dbindex_type="1100" initialValue="" name="labor_hours   "/>
+      </UML:Entity>
+      <UML:Entity visibility="public" isSpecification="false" namespace="Entity_Relationship_Model" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="ent_materials" name="materials">
+       <UML:EntityAttribute visibility="public" values="" isSpecification="false" namespace="ent_materials" allow_null="0" isAbstract="false" isLeaf="false" attributes="" auto_increment="1" isRoot="false" xmi.id="ent_materials_a1" type="ierCihHTolzk" dbindex_type="1101" initialValue="" name="material_id   "/>
+       <UML:EntityAttribute visibility="public" values="" isSpecification="false" namespace="ent_materials" allow_null="0" isAbstract="false" isLeaf="false" attributes="" auto_increment="0" isRoot="false" xmi.id="ent_materials_a2" type="ierCihHTolzk" dbindex_type="1100" initialValue="" name="name   "/>
+       <UML:EntityAttribute visibility="public" values="" isSpecification="false" namespace="ent_materials" allow_null="0" isAbstract="false" isLeaf="false" attributes="" auto_increment="0" isRoot="false" xmi.id="ent_materials_a3" type="ierCihHTolzk" dbindex_type="1100" initialValue="" name="unit   "/>
+       <UML:EntityAttribute visibility="public" values="" isSpecification="false" namespace="ent_materials" allow_null="0" isAbstract="false" isLeaf="false" attributes="" auto_increment="0" isRoot="false" xmi.id="ent_materials_a4" type="ierCihHTolzk" dbindex_type="1100" initialValue="" name="price   "/>
+       <UML:EntityAttribute visibility="public" values="" isSpecification="false" namespace="ent_materials" allow_null="0" isAbstract="false" isLeaf="false" attributes="" auto_increment="0" isRoot="false" xmi.id="ent_materials_a5" type="ierCihHTolzk" dbindex_type="1100" initialValue="" name="stock_qty   "/>
+       <UML:EntityAttribute visibility="public" values="" isSpecification="false" namespace="ent_materials" allow_null="0" isAbstract="false" isLeaf="false" attributes="" auto_increment="0" isRoot="false" xmi.id="ent_materials_a6" type="ierCihHTolzk" dbindex_type="1100" initialValue="" name="min_stock   "/>
+      </UML:Entity>
+      <UML:Entity visibility="public" isSpecification="false" namespace="Entity_Relationship_Model" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="ent_prodmat" name="product_materials">
+       <UML:EntityAttribute visibility="public" values="" isSpecification="false" namespace="ent_prodmat" allow_null="0" isAbstract="false" isLeaf="false" attributes="" auto_increment="0" isRoot="false" xmi.id="ent_prodmat_a1" type="ierCihHTolzk" dbindex_type="1101" initialValue="" name="product_id   "/>
+       <UML:EntityAttribute visibility="public" values="" isSpecification="false" namespace="ent_prodmat" allow_null="0" isAbstract="false" isLeaf="false" attributes="" auto_increment="0" isRoot="false" xmi.id="ent_prodmat_a2" type="ierCihHTolzk" dbindex_type="1101" initialValue="" name="material_id   "/>
+       <UML:EntityAttribute visibility="public" values="" isSpecification="false" namespace="ent_prodmat" allow_null="0" isAbstract="false" isLeaf="false" attributes="" auto_increment="0" isRoot="false" xmi.id="ent_prodmat_a3" type="ierCihHTolzk" dbindex_type="1100" initialValue="" name="qty_per_unit   "/>
+      </UML:Entity>
+      <UML:Entity visibility="public" isSpecification="false" namespace="Entity_Relationship_Model" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="ent_orders" name="orders">
+       <UML:EntityAttribute visibility="public" values="" isSpecification="false" namespace="ent_orders" allow_null="0" isAbstract="false" isLeaf="false" attributes="" auto_increment="1" isRoot="false" xmi.id="ent_orders_a1" type="ierCihHTolzk" dbindex_type="1101" initialValue="" name="order_id   "/>
+       <UML:EntityAttribute visibility="public" values="" isSpecification="false" namespace="ent_orders" allow_null="0" isAbstract="false" isLeaf="false" attributes="" auto_increment="0" isRoot="false" xmi.id="ent_orders_a2" type="ierCihHTolzk" dbindex_type="1100" initialValue="" name="order_number   "/>
+       <UML:EntityAttribute visibility="public" values="" isSpecification="false" namespace="ent_orders" allow_null="0" isAbstract="false" isLeaf="false" attributes="" auto_increment="0" isRoot="false" xmi.id="ent_orders_a3" type="ierCihHTolzk" dbindex_type="1100" initialValue="" name="client_id   "/>
+       <UML:EntityAttribute visibility="public" values="" isSpecification="false" namespace="ent_orders" allow_null="0" isAbstract="false" isLeaf="false" attributes="" auto_increment="0" isRoot="false" xmi.id="ent_orders_a4" type="ierCihHTolzk" dbindex_type="1100" initialValue="" name="master_id   "/>
+       <UML:EntityAttribute visibility="public" values="" isSpecification="false" namespace="ent_orders" allow_null="0" isAbstract="false" isLeaf="false" attributes="" auto_increment="0" isRoot="false" xmi.id="ent_orders_a5" type="ierCihHTolzk" dbindex_type="1100" initialValue="" name="status   "/>
+       <UML:EntityAttribute visibility="public" values="" isSpecification="false" namespace="ent_orders" allow_null="0" isAbstract="false" isLeaf="false" attributes="" auto_increment="0" isRoot="false" xmi.id="ent_orders_a6" type="ierCihHTolzk" dbindex_type="1100" initialValue="" name="created_at   "/>
+       <UML:EntityAttribute visibility="public" values="" isSpecification="false" namespace="ent_orders" allow_null="0" isAbstract="false" isLeaf="false" attributes="" auto_increment="0" isRoot="false" xmi.id="ent_orders_a7" type="ierCihHTolzk" dbindex_type="1100" initialValue="" name="due_date   "/>
+      </UML:Entity>
+      <UML:Entity visibility="public" isSpecification="false" namespace="Entity_Relationship_Model" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="ent_orderitems" name="order_items">
+       <UML:EntityAttribute visibility="public" values="" isSpecification="false" namespace="ent_orderitems" allow_null="0" isAbstract="false" isLeaf="false" attributes="" auto_increment="1" isRoot="false" xmi.id="ent_orderitems_a1" type="ierCihHTolzk" dbindex_type="1101" initialValue="" name="order_item_id   "/>
+       <UML:EntityAttribute visibility="public" values="" isSpecification="false" namespace="ent_orderitems" allow_null="0" isAbstract="false" isLeaf="false" attributes="" auto_increment="0" isRoot="false" xmi.id="ent_orderitems_a2" type="ierCihHTolzk" dbindex_type="1100" initialValue="" name="order_id   "/>
+       <UML:EntityAttribute visibility="public" values="" isSpecification="false" namespace="ent_orderitems" allow_null="0" isAbstract="false" isLeaf="false" attributes="" auto_increment="0" isRoot="false" xmi.id="ent_orderitems_a3" type="ierCihHTolzk" dbindex_type="1100" initialValue="" name="product_id   "/>
+       <UML:EntityAttribute visibility="public" values="" isSpecification="false" namespace="ent_orderitems" allow_null="0" isAbstract="false" isLeaf="false" attributes="" auto_increment="0" isRoot="false" xmi.id="ent_orderitems_a4" type="ierCihHTolzk" dbindex_type="1100" initialValue="" name="quantity   "/>
+       <UML:EntityAttribute visibility="public" values="" isSpecification="false" namespace="ent_orderitems" allow_null="0" isAbstract="false" isLeaf="false" attributes="" auto_increment="0" isRoot="false" xmi.id="ent_orderitems_a5" type="ierCihHTolzk" dbindex_type="1100" initialValue="" name="unit_price   "/>
+      </UML:Entity>
+      <UML:Entity visibility="public" isSpecification="false" namespace="Entity_Relationship_Model" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="ent_payments" name="payments">
+       <UML:EntityAttribute visibility="public" values="" isSpecification="false" namespace="ent_payments" allow_null="0" isAbstract="false" isLeaf="false" attributes="" auto_increment="1" isRoot="false" xmi.id="ent_payments_a1" type="ierCihHTolzk" dbindex_type="1101" initialValue="" name="payment_id   "/>
+       <UML:EntityAttribute visibility="public" values="" isSpecification="false" namespace="ent_payments" allow_null="0" isAbstract="false" isLeaf="false" attributes="" auto_increment="0" isRoot="false" xmi.id="ent_payments_a2" type="ierCihHTolzk" dbindex_type="1100" initialValue="" name="order_id   "/>
+       <UML:EntityAttribute visibility="public" values="" isSpecification="false" namespace="ent_payments" allow_null="0" isAbstract="false" isLeaf="false" attributes="" auto_increment="0" isRoot="false" xmi.id="ent_payments_a3" type="ierCihHTolzk" dbindex_type="1100" initialValue="" name="paid_at   "/>
+       <UML:EntityAttribute visibility="public" values="" isSpecification="false" namespace="ent_payments" allow_null="0" isAbstract="false" isLeaf="false" attributes="" auto_increment="0" isRoot="false" xmi.id="ent_payments_a4" type="ierCihHTolzk" dbindex_type="1100" initialValue="" name="amount   "/>
+      </UML:Entity>
+      <UML:Entity visibility="public" isSpecification="false" namespace="Entity_Relationship_Model" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="ent_movements" name="material_movements">
+       <UML:EntityAttribute visibility="public" values="" isSpecification="false" namespace="ent_movements" allow_null="0" isAbstract="false" isLeaf="false" attributes="" auto_increment="1" isRoot="false" xmi.id="ent_movements_a1" type="ierCihHTolzk" dbindex_type="1101" initialValue="" name="movement_id   "/>
+       <UML:EntityAttribute visibility="public" values="" isSpecification="false" namespace="ent_movements" allow_null="0" isAbstract="false" isLeaf="false" attributes="" auto_increment="0" isRoot="false" xmi.id="ent_movements_a2" type="ierCihHTolzk" dbindex_type="1100" initialValue="" name="material_id   "/>
+       <UML:EntityAttribute visibility="public" values="" isSpecification="false" namespace="ent_movements" allow_null="0" isAbstract="false" isLeaf="false" attributes="" auto_increment="0" isRoot="false" xmi.id="ent_movements_a3" type="ierCihHTolzk" dbindex_type="1100" initialValue="" name="movement_type   "/>
+       <UML:EntityAttribute visibility="public" values="" isSpecification="false" namespace="ent_movements" allow_null="0" isAbstract="false" isLeaf="false" attributes="" auto_increment="0" isRoot="false" xmi.id="ent_movements_a4" type="ierCihHTolzk" dbindex_type="1100" initialValue="" name="quantity   "/>
+       <UML:EntityAttribute visibility="public" values="" isSpecification="false" namespace="ent_movements" allow_null="0" isAbstract="false" isLeaf="false" attributes="" auto_increment="0" isRoot="false" xmi.id="ent_movements_a5" type="ierCihHTolzk" dbindex_type="1100" initialValue="" name="moved_at   "/>
+      </UML:Entity>
+      <UML:Entity visibility="public" isSpecification="false" namespace="Entity_Relationship_Model" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="ent_history" name="order_status_history">
+       <UML:EntityAttribute visibility="public" values="" isSpecification="false" namespace="ent_history" allow_null="0" isAbstract="false" isLeaf="false" attributes="" auto_increment="1" isRoot="false" xmi.id="ent_history_a1" type="ierCihHTolzk" dbindex_type="1101" initialValue="" name="history_id   "/>
+       <UML:EntityAttribute visibility="public" values="" isSpecification="false" namespace="ent_history" allow_null="0" isAbstract="false" isLeaf="false" attributes="" auto_increment="0" isRoot="false" xmi.id="ent_history_a2" type="ierCihHTolzk" dbindex_type="1100" initialValue="" name="order_id   "/>
+       <UML:EntityAttribute visibility="public" values="" isSpecification="false" namespace="ent_history" allow_null="0" isAbstract="false" isLeaf="false" attributes="" auto_increment="0" isRoot="false" xmi.id="ent_history_a3" type="ierCihHTolzk" dbindex_type="1100" initialValue="" name="status   "/>
+       <UML:EntityAttribute visibility="public" values="" isSpecification="false" namespace="ent_history" allow_null="0" isAbstract="false" isLeaf="false" attributes="" auto_increment="0" isRoot="false" xmi.id="ent_history_a4" type="ierCihHTolzk" dbindex_type="1100" initialValue="" name="changed_at   "/>
+      </UML:Entity>
+      <UML:Association visibility="public" isSpecification="false" namespace="Entity_Relationship_Model" xmi.id="assoc_users_orders" name="мастер заказов">
+       <UML:Association.connection>
+        <UML:AssociationEnd changeability="changeable" visibility="public" isNavigable="true" isSpecification="false" multiplicity="1" xmi.id="assoc_users_orders_endA" type="ent_users" name="" aggregation="none"/>
+        <UML:AssociationEnd changeability="changeable" visibility="public" isNavigable="true" isSpecification="false" relationship="true" multiplicity="0..*" xmi.id="assoc_users_orders_endB" type="ent_orders" name="" aggregation="none"/>
+       </UML:Association.connection>
+      </UML:Association>
+      <UML:Association visibility="public" isSpecification="false" namespace="Entity_Relationship_Model" xmi.id="assoc_clients_orders" name="заказы клиента">
+       <UML:Association.connection>
+        <UML:AssociationEnd changeability="changeable" visibility="public" isNavigable="true" isSpecification="false" multiplicity="1" xmi.id="assoc_clients_orders_endA" type="ent_clients" name="" aggregation="none"/>
+        <UML:AssociationEnd changeability="changeable" visibility="public" isNavigable="true" isSpecification="false" relationship="true" multiplicity="0..*" xmi.id="assoc_clients_orders_endB" type="ent_orders" name="" aggregation="none"/>
+       </UML:Association.connection>
+      </UML:Association>
+      <UML:Association visibility="public" isSpecification="false" namespace="Entity_Relationship_Model" xmi.id="assoc_products_prodmat" name="спецификация">
+       <UML:Association.connection>
+        <UML:AssociationEnd changeability="changeable" visibility="public" isNavigable="true" isSpecification="false" multiplicity="1" xmi.id="assoc_products_prodmat_endA" type="ent_products" name="" aggregation="none"/>
+        <UML:AssociationEnd changeability="changeable" visibility="public" isNavigable="true" isSpecification="false" relationship="true" multiplicity="0..*" xmi.id="assoc_products_prodmat_endB" type="ent_prodmat" name="" aggregation="none"/>
+       </UML:Association.connection>
+      </UML:Association>
+      <UML:Association visibility="public" isSpecification="false" namespace="Entity_Relationship_Model" xmi.id="assoc_materials_prodmat" name="норма расхода">
+       <UML:Association.connection>
+        <UML:AssociationEnd changeability="changeable" visibility="public" isNavigable="true" isSpecification="false" multiplicity="1" xmi.id="assoc_materials_prodmat_endA" type="ent_materials" name="" aggregation="none"/>
+        <UML:AssociationEnd changeability="changeable" visibility="public" isNavigable="true" isSpecification="false" relationship="true" multiplicity="0..*" xmi.id="assoc_materials_prodmat_endB" type="ent_prodmat" name="" aggregation="none"/>
+       </UML:Association.connection>
+      </UML:Association>
+      <UML:Association visibility="public" isSpecification="false" namespace="Entity_Relationship_Model" xmi.id="assoc_products_items" name="изделие в позиции">
+       <UML:Association.connection>
+        <UML:AssociationEnd changeability="changeable" visibility="public" isNavigable="true" isSpecification="false" multiplicity="1" xmi.id="assoc_products_items_endA" type="ent_products" name="" aggregation="none"/>
+        <UML:AssociationEnd changeability="changeable" visibility="public" isNavigable="true" isSpecification="false" relationship="true" multiplicity="0..*" xmi.id="assoc_products_items_endB" type="ent_orderitems" name="" aggregation="none"/>
+       </UML:Association.connection>
+      </UML:Association>
+      <UML:Association visibility="public" isSpecification="false" namespace="Entity_Relationship_Model" xmi.id="assoc_orders_items" name="состав заказа">
+       <UML:Association.connection>
+        <UML:AssociationEnd changeability="changeable" visibility="public" isNavigable="true" isSpecification="false" multiplicity="1" xmi.id="assoc_orders_items_endA" type="ent_orders" name="" aggregation="none"/>
+        <UML:AssociationEnd changeability="changeable" visibility="public" isNavigable="true" isSpecification="false" relationship="true" multiplicity="1..*" xmi.id="assoc_orders_items_endB" type="ent_orderitems" name="" aggregation="none"/>
+       </UML:Association.connection>
+      </UML:Association>
+      <UML:Association visibility="public" isSpecification="false" namespace="Entity_Relationship_Model" xmi.id="assoc_orders_payments" name="платежи по заказу">
+       <UML:Association.connection>
+        <UML:AssociationEnd changeability="changeable" visibility="public" isNavigable="true" isSpecification="false" multiplicity="1" xmi.id="assoc_orders_payments_endA" type="ent_orders" name="" aggregation="none"/>
+        <UML:AssociationEnd changeability="changeable" visibility="public" isNavigable="true" isSpecification="false" relationship="true" multiplicity="0..*" xmi.id="assoc_orders_payments_endB" type="ent_payments" name="" aggregation="none"/>
+       </UML:Association.connection>
+      </UML:Association>
+      <UML:Association visibility="public" isSpecification="false" namespace="Entity_Relationship_Model" xmi.id="assoc_materials_movements" name="движение материала">
+       <UML:Association.connection>
+        <UML:AssociationEnd changeability="changeable" visibility="public" isNavigable="true" isSpecification="false" multiplicity="1" xmi.id="assoc_materials_movements_endA" type="ent_materials" name="" aggregation="none"/>
+        <UML:AssociationEnd changeability="changeable" visibility="public" isNavigable="true" isSpecification="false" relationship="true" multiplicity="0..*" xmi.id="assoc_materials_movements_endB" type="ent_movements" name="" aggregation="none"/>
+       </UML:Association.connection>
+      </UML:Association>
+      <UML:Association visibility="public" isSpecification="false" namespace="Entity_Relationship_Model" xmi.id="assoc_orders_history" name="история статусов">
+       <UML:Association.connection>
+        <UML:AssociationEnd changeability="changeable" visibility="public" isNavigable="true" isSpecification="false" multiplicity="1" xmi.id="assoc_orders_history_endA" type="ent_orders" name="" aggregation="none"/>
+        <UML:AssociationEnd changeability="changeable" visibility="public" isNavigable="true" isSpecification="false" relationship="true" multiplicity="0..*" xmi.id="assoc_orders_history_endB" type="ent_history" name="" aggregation="none"/>
+       </UML:Association.connection>
+      </UML:Association>
+     </UML:Namespace.ownedElement>
+     <XMI.extension xmi.extender="umbrello">
+      <diagrams>
+       <diagram showopsig="1" linecolor="#7a5230" snapx="25" showattribassocs="1" snapy="25" linewidth="1" showattsig="1" textcolor="#000000" isopen="1" showpackage="1" showpubliconly="0" showstereotype="1" name="ER-модель «Мебельный цех»" font="Sans Serif,9,-1,0,50,0,0,0,0,0" canvasheight="956" canvaswidth="1400" localid="-1" snapcsgrid="0" showgrid="1" showops="1" griddotcolor="#d3d3d3" backgroundcolor="#ffffff" usefillcolor="1" fillcolor="#ffffcc" zoom="75" xmi.id="dgm_er_mebel" documentation="Логическая модель данных ИС «Мебельный цех»" showscope="1" snapgrid="1" showatts="1" type="9">
+        <widgets>
+         <entitywidget width="320" showstereotype="1" x="40" usesdiagramusefillcolor="0" y="40" usesdiagramfillcolor="0" isinstance="0" localid="ent_users" fillcolor="#ffffcc" height="166" linecolor="#7a5230" xmi.id="ent_users" textcolor="#000000" usefillcolor="1" linewidth="1" font="Sans Serif,9,-1,0,50,0,0,0,0,0"/>
+         <entitywidget width="320" showstereotype="1" x="400" usesdiagramusefillcolor="0" y="40" usesdiagramfillcolor="0" isinstance="0" localid="ent_clients" fillcolor="#ffffcc" height="166" linecolor="#7a5230" xmi.id="ent_clients" textcolor="#000000" usefillcolor="1" linewidth="1" font="Sans Serif,9,-1,0,50,0,0,0,0,0"/>
+         <entitywidget width="320" showstereotype="1" x="760" usesdiagramusefillcolor="0" y="40" usesdiagramfillcolor="0" isinstance="0" localid="ent_products" fillcolor="#ffffcc" height="166" linecolor="#7a5230" xmi.id="ent_products" textcolor="#000000" usefillcolor="1" linewidth="1" font="Sans Serif,9,-1,0,50,0,0,0,0,0"/>
+         <entitywidget width="320" showstereotype="1" x="1120" usesdiagramusefillcolor="0" y="40" usesdiagramfillcolor="0" isinstance="0" localid="ent_materials" fillcolor="#ffffcc" height="188" linecolor="#7a5230" xmi.id="ent_materials" textcolor="#000000" usefillcolor="1" linewidth="1" font="Sans Serif,9,-1,0,50,0,0,0,0,0"/>
+         <entitywidget width="320" showstereotype="1" x="40" usesdiagramusefillcolor="0" y="430" usesdiagramfillcolor="0" isinstance="0" localid="ent_prodmat" fillcolor="#ffffcc" height="122" linecolor="#7a5230" xmi.id="ent_prodmat" textcolor="#000000" usefillcolor="1" linewidth="1" font="Sans Serif,9,-1,0,50,0,0,0,0,0"/>
+         <entitywidget width="320" showstereotype="1" x="400" usesdiagramusefillcolor="0" y="430" usesdiagramfillcolor="0" isinstance="0" localid="ent_orders" fillcolor="#ffffcc" height="210" linecolor="#7a5230" xmi.id="ent_orders" textcolor="#000000" usefillcolor="1" linewidth="1" font="Sans Serif,9,-1,0,50,0,0,0,0,0"/>
+         <entitywidget width="320" showstereotype="1" x="760" usesdiagramusefillcolor="0" y="430" usesdiagramfillcolor="0" isinstance="0" localid="ent_orderitems" fillcolor="#ffffcc" height="166" linecolor="#7a5230" xmi.id="ent_orderitems" textcolor="#000000" usefillcolor="1" linewidth="1" font="Sans Serif,9,-1,0,50,0,0,0,0,0"/>
+         <entitywidget width="320" showstereotype="1" x="1120" usesdiagramusefillcolor="0" y="430" usesdiagramfillcolor="0" isinstance="0" localid="ent_payments" fillcolor="#ffffcc" height="144" linecolor="#7a5230" xmi.id="ent_payments" textcolor="#000000" usefillcolor="1" linewidth="1" font="Sans Serif,9,-1,0,50,0,0,0,0,0"/>
+         <entitywidget width="320" showstereotype="1" x="40" usesdiagramusefillcolor="0" y="830" usesdiagramfillcolor="0" isinstance="0" localid="ent_movements" fillcolor="#ffffcc" height="166" linecolor="#7a5230" xmi.id="ent_movements" textcolor="#000000" usefillcolor="1" linewidth="1" font="Sans Serif,9,-1,0,50,0,0,0,0,0"/>
+         <entitywidget width="320" showstereotype="1" x="400" usesdiagramusefillcolor="0" y="830" usesdiagramfillcolor="0" isinstance="0" localid="ent_history" fillcolor="#ffffcc" height="144" linecolor="#7a5230" xmi.id="ent_history" textcolor="#000000" usefillcolor="1" linewidth="1" font="Sans Serif,9,-1,0,50,0,0,0,0,0"/>
+        </widgets>
+        <messages/>
+        <associations>
+         <assocwidget indexa="1" indexb="1" usesdiagramusefillcolor="0" widgetaid="ent_users" usesdiagramfillcolor="0" fillcolor="#000000" linecolor="#7a5230" seqnum="" totalcounta="2" xmi.id="assoc_users_orders" widgetbid="ent_orders" totalcountb="2" type="519" textcolor="#000000" usefillcolor="0" linewidth="1" font="Sans Serif,9,-1,0,50,0,0,0,0,0">
+          <linepath layout="Polyline">
+           <startpoint startx="360" starty="206"/>
+           <endpoint endx="400" endy="430"/>
+          </linepath>
+          <floatingtext linecolor="none" usesdiagramfillcolor="1" linewidth="none" textcolor="#000000" usesdiagramusefillcolor="1" x="312" y="228" text="1" font="Sans Serif,9,-1,5,50,0,0,0,0,0" localid="lft_1_a" pretext="" role="701" width="15" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="ft_1_a" height="19"/>
+          <floatingtext linecolor="none" usesdiagramfillcolor="1" linewidth="none" textcolor="#000000" usesdiagramusefillcolor="1" x="437" y="372" text="0..*" font="Sans Serif,9,-1,5,50,0,0,0,0,0" localid="lft_1_b" pretext="" role="702" width="26" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="ft_1_b" height="19"/>
+         </assocwidget>
+         <assocwidget indexa="1" indexb="1" usesdiagramusefillcolor="0" widgetaid="ent_clients" usesdiagramfillcolor="0" fillcolor="#000000" linecolor="#7a5230" seqnum="" totalcounta="2" xmi.id="assoc_clients_orders" widgetbid="ent_orders" totalcountb="2" type="519" textcolor="#000000" usefillcolor="0" linewidth="1" font="Sans Serif,9,-1,0,50,0,0,0,0,0">
+          <linepath layout="Polyline">
+           <startpoint startx="560" starty="206"/>
+           <endpoint endx="560" endy="430"/>
+          </linepath>
+          <floatingtext linecolor="none" usesdiagramfillcolor="1" linewidth="none" textcolor="#000000" usesdiagramusefillcolor="1" x="564" y="228" text="1" font="Sans Serif,9,-1,5,50,0,0,0,0,0" localid="lft_2_a" pretext="" role="701" width="15" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="ft_2_a" height="19"/>
+          <floatingtext linecolor="none" usesdiagramfillcolor="1" linewidth="none" textcolor="#000000" usesdiagramusefillcolor="1" x="564" y="372" text="0..*" font="Sans Serif,9,-1,5,50,0,0,0,0,0" localid="lft_2_b" pretext="" role="702" width="26" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="ft_2_b" height="19"/>
+         </assocwidget>
+         <assocwidget indexa="1" indexb="1" usesdiagramusefillcolor="0" widgetaid="ent_products" usesdiagramfillcolor="0" fillcolor="#000000" linecolor="#7a5230" seqnum="" totalcounta="2" xmi.id="assoc_products_prodmat" widgetbid="ent_prodmat" totalcountb="2" type="519" textcolor="#000000" usefillcolor="0" linewidth="1" font="Sans Serif,9,-1,0,50,0,0,0,0,0">
+          <linepath layout="Polyline">
+           <startpoint startx="760" starty="206"/>
+           <endpoint endx="360" endy="430"/>
+          </linepath>
+          <floatingtext linecolor="none" usesdiagramfillcolor="1" linewidth="none" textcolor="#000000" usesdiagramusefillcolor="1" x="685" y="228" text="1" font="Sans Serif,9,-1,5,50,0,0,0,0,0" localid="lft_3_a" pretext="" role="701" width="15" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="ft_3_a" height="19"/>
+          <floatingtext linecolor="none" usesdiagramfillcolor="1" linewidth="none" textcolor="#000000" usesdiagramusefillcolor="1" x="402" y="372" text="0..*" font="Sans Serif,9,-1,5,50,0,0,0,0,0" localid="lft_3_b" pretext="" role="702" width="26" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="ft_3_b" height="19"/>
+         </assocwidget>
+         <assocwidget indexa="1" indexb="1" usesdiagramusefillcolor="0" widgetaid="ent_materials" usesdiagramfillcolor="0" fillcolor="#000000" linecolor="#7a5230" seqnum="" totalcounta="2" xmi.id="assoc_materials_prodmat" widgetbid="ent_prodmat" totalcountb="2" type="519" textcolor="#000000" usefillcolor="0" linewidth="1" font="Sans Serif,9,-1,0,50,0,0,0,0,0">
+          <linepath layout="Polyline">
+           <startpoint startx="1120" starty="228"/>
+           <endpoint endx="360" endy="430"/>
+          </linepath>
+          <floatingtext linecolor="none" usesdiagramfillcolor="1" linewidth="none" textcolor="#000000" usesdiagramusefillcolor="1" x="987" y="214" text="1" font="Sans Serif,9,-1,5,50,0,0,0,0,0" localid="lft_4_a" pretext="" role="701" width="15" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="ft_4_a" height="19"/>
+          <floatingtext linecolor="none" usesdiagramfillcolor="1" linewidth="none" textcolor="#000000" usesdiagramusefillcolor="1" x="501" y="375" text="0..*" font="Sans Serif,9,-1,5,50,0,0,0,0,0" localid="lft_4_b" pretext="" role="702" width="26" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="ft_4_b" height="19"/>
+         </assocwidget>
+         <assocwidget indexa="1" indexb="1" usesdiagramusefillcolor="0" widgetaid="ent_products" usesdiagramfillcolor="0" fillcolor="#000000" linecolor="#7a5230" seqnum="" totalcounta="2" xmi.id="assoc_products_items" widgetbid="ent_orderitems" totalcountb="2" type="519" textcolor="#000000" usefillcolor="0" linewidth="1" font="Sans Serif,9,-1,0,50,0,0,0,0,0">
+          <linepath layout="Polyline">
+           <startpoint startx="920" starty="206"/>
+           <endpoint endx="920" endy="430"/>
+          </linepath>
+          <floatingtext linecolor="none" usesdiagramfillcolor="1" linewidth="none" textcolor="#000000" usesdiagramusefillcolor="1" x="924" y="228" text="1" font="Sans Serif,9,-1,5,50,0,0,0,0,0" localid="lft_5_a" pretext="" role="701" width="15" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="ft_5_a" height="19"/>
+          <floatingtext linecolor="none" usesdiagramfillcolor="1" linewidth="none" textcolor="#000000" usesdiagramusefillcolor="1" x="924" y="372" text="0..*" font="Sans Serif,9,-1,5,50,0,0,0,0,0" localid="lft_5_b" pretext="" role="702" width="26" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="ft_5_b" height="19"/>
+         </assocwidget>
+         <assocwidget indexa="1" indexb="1" usesdiagramusefillcolor="0" widgetaid="ent_orders" usesdiagramfillcolor="0" fillcolor="#000000" linecolor="#7a5230" seqnum="" totalcounta="2" xmi.id="assoc_orders_items" widgetbid="ent_orderitems" totalcountb="2" type="519" textcolor="#000000" usefillcolor="0" linewidth="1" font="Sans Serif,9,-1,0,50,0,0,0,0,0">
+          <linepath layout="Polyline">
+           <startpoint startx="720" starty="523"/>
+           <endpoint endx="760" endy="523"/>
+          </linepath>
+          <floatingtext linecolor="none" usesdiagramfillcolor="1" linewidth="none" textcolor="#000000" usesdiagramusefillcolor="1" x="731" y="507" text="1" font="Sans Serif,9,-1,5,50,0,0,0,0,0" localid="lft_6_a" pretext="" role="701" width="15" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="ft_6_a" height="19"/>
+          <floatingtext linecolor="none" usesdiagramfillcolor="1" linewidth="none" textcolor="#000000" usesdiagramusefillcolor="1" x="757" y="505" text="1..*" font="Sans Serif,9,-1,5,50,0,0,0,0,0" localid="lft_6_b" pretext="" role="702" width="26" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="ft_6_b" height="19"/>
+         </assocwidget>
+         <assocwidget indexa="1" indexb="1" usesdiagramusefillcolor="0" widgetaid="ent_orders" usesdiagramfillcolor="0" fillcolor="#000000" linecolor="#7a5230" seqnum="" totalcounta="2" xmi.id="assoc_orders_payments" widgetbid="ent_payments" totalcountb="2" type="519" textcolor="#000000" usefillcolor="0" linewidth="1" font="Sans Serif,9,-1,0,50,0,0,0,0,0">
+          <linepath layout="Polyline">
+           <startpoint startx="720" starty="509"/>
+           <endpoint endx="1120" endy="509"/>
+          </linepath>
+          <floatingtext linecolor="none" usesdiagramfillcolor="1" linewidth="none" textcolor="#000000" usesdiagramusefillcolor="1" x="796" y="507" text="1" font="Sans Serif,9,-1,5,50,0,0,0,0,0" localid="lft_7_a" pretext="" role="701" width="15" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="ft_7_a" height="19"/>
+          <floatingtext linecolor="none" usesdiagramfillcolor="1" linewidth="none" textcolor="#000000" usesdiagramusefillcolor="1" x="1052" y="494" text="0..*" font="Sans Serif,9,-1,5,50,0,0,0,0,0" localid="lft_7_b" pretext="" role="702" width="26" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="ft_7_b" height="19"/>
+         </assocwidget>
+         <assocwidget indexa="1" indexb="1" usesdiagramusefillcolor="0" widgetaid="ent_materials" usesdiagramfillcolor="0" fillcolor="#000000" linecolor="#7a5230" seqnum="" totalcounta="2" xmi.id="assoc_materials_movements" widgetbid="ent_movements" totalcountb="2" type="519" textcolor="#000000" usefillcolor="0" linewidth="1" font="Sans Serif,9,-1,0,50,0,0,0,0,0">
+          <linepath layout="Polyline">
+           <startpoint startx="1120" starty="228"/>
+           <endpoint endx="360" endy="830"/>
+          </linepath>
+          <floatingtext linecolor="none" usesdiagramfillcolor="1" linewidth="none" textcolor="#000000" usesdiagramusefillcolor="1" x="1004" y="318" text="1" font="Sans Serif,9,-1,5,50,0,0,0,0,0" localid="lft_8_a" pretext="" role="701" width="15" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="ft_8_a" height="19"/>
+          <floatingtext linecolor="none" usesdiagramfillcolor="1" linewidth="none" textcolor="#000000" usesdiagramusefillcolor="1" x="475" y="700" text="0..*" font="Sans Serif,9,-1,5,50,0,0,0,0,0" localid="lft_8_b" pretext="" role="702" width="26" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="ft_8_b" height="19"/>
+         </assocwidget>
+         <assocwidget indexa="1" indexb="1" usesdiagramusefillcolor="0" widgetaid="ent_orders" usesdiagramfillcolor="0" fillcolor="#000000" linecolor="#7a5230" seqnum="" totalcounta="2" xmi.id="assoc_orders_history" widgetbid="ent_history" totalcountb="2" type="519" textcolor="#000000" usefillcolor="0" linewidth="1" font="Sans Serif,9,-1,0,50,0,0,0,0,0">
+          <linepath layout="Polyline">
+           <startpoint startx="560" starty="640"/>
+           <endpoint endx="560" endy="830"/>
+          </linepath>
+          <floatingtext linecolor="none" usesdiagramfillcolor="1" linewidth="none" textcolor="#000000" usesdiagramusefillcolor="1" x="564" y="656" text="1" font="Sans Serif,9,-1,5,50,0,0,0,0,0" localid="lft_9_a" pretext="" role="701" width="15" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="ft_9_a" height="19"/>
+          <floatingtext linecolor="none" usesdiagramfillcolor="1" linewidth="none" textcolor="#000000" usesdiagramusefillcolor="1" x="575" y="775" text="0..*" font="Sans Serif,9,-1,5,50,0,0,0,0,0" localid="lft_9_b" pretext="" role="702" width="26" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="ft_9_b" height="19"/>
+         </assocwidget>
+        </associations>
+       </diagram>
+      </diagrams>
+     </XMI.extension>
+    </UML:Model>
+   </UML:Namespace.ownedElement>
+  </UML:Model>
+ </XMI.content>
+ <XMI.extensions xmi.extender="umbrello">
+  <docsettings viewid="dgm_er_mebel" uniqueid="DVRnRboYT33o" documentation=""/>
+  <listview>
+   <listitem open="1" type="800" id="Views">
+    <listitem open="1" type="821" id="Component_View"/>
+    <listitem open="1" type="827" id="Deployment_View"/>
+    <listitem open="1" type="836" id="Entity_Relationship_Model">
+     <listitem open="0" type="832" id="ent_clients">
+      <listitem open="0" type="833" id="ent_clients_a5"/>
+      <listitem open="0" type="833" id="ent_clients_a1"/>
+      <listitem open="0" type="833" id="ent_clients_a4"/>
+      <listitem open="0" type="833" id="ent_clients_a2"/>
+      <listitem open="0" type="833" id="ent_clients_a3"/>
+     </listitem>
+     <listitem open="1" type="834" id="dgm_er_mebel" label="ER-модель «Мебельный цех»"/>
+     <listitem open="0" type="832" id="ent_movements">
+      <listitem open="0" type="833" id="ent_movements_a2"/>
+      <listitem open="0" type="833" id="ent_movements_a5"/>
+      <listitem open="0" type="833" id="ent_movements_a1"/>
+      <listitem open="0" type="833" id="ent_movements_a3"/>
+      <listitem open="0" type="833" id="ent_movements_a4"/>
+     </listitem>
+     <listitem open="0" type="832" id="ent_materials">
+      <listitem open="0" type="833" id="ent_materials_a1"/>
+      <listitem open="0" type="833" id="ent_materials_a6"/>
+      <listitem open="0" type="833" id="ent_materials_a2"/>
+      <listitem open="0" type="833" id="ent_materials_a4"/>
+      <listitem open="0" type="833" id="ent_materials_a5"/>
+      <listitem open="0" type="833" id="ent_materials_a3"/>
+     </listitem>
+     <listitem open="0" type="832" id="ent_orderitems">
+      <listitem open="0" type="833" id="ent_orderitems_a2"/>
+      <listitem open="0" type="833" id="ent_orderitems_a1"/>
+      <listitem open="0" type="833" id="ent_orderitems_a3"/>
+      <listitem open="0" type="833" id="ent_orderitems_a4"/>
+      <listitem open="0" type="833" id="ent_orderitems_a5"/>
+     </listitem>
+     <listitem open="0" type="832" id="ent_history">
+      <listitem open="0" type="833" id="ent_history_a4"/>
+      <listitem open="0" type="833" id="ent_history_a1"/>
+      <listitem open="0" type="833" id="ent_history_a2"/>
+      <listitem open="0" type="833" id="ent_history_a3"/>
+     </listitem>
+     <listitem open="0" type="832" id="ent_orders">
+      <listitem open="0" type="833" id="ent_orders_a3"/>
+      <listitem open="0" type="833" id="ent_orders_a6"/>
+      <listitem open="0" type="833" id="ent_orders_a7"/>
+      <listitem open="0" type="833" id="ent_orders_a4"/>
+      <listitem open="0" type="833" id="ent_orders_a1"/>
+      <listitem open="0" type="833" id="ent_orders_a2"/>
+      <listitem open="0" type="833" id="ent_orders_a5"/>
+     </listitem>
+     <listitem open="0" type="832" id="ent_payments">
+      <listitem open="0" type="833" id="ent_payments_a4"/>
+      <listitem open="0" type="833" id="ent_payments_a2"/>
+      <listitem open="0" type="833" id="ent_payments_a3"/>
+      <listitem open="0" type="833" id="ent_payments_a1"/>
+     </listitem>
+     <listitem open="0" type="832" id="ent_prodmat">
+      <listitem open="0" type="833" id="ent_prodmat_a2"/>
+      <listitem open="0" type="833" id="ent_prodmat_a1"/>
+      <listitem open="0" type="833" id="ent_prodmat_a3"/>
+     </listitem>
+     <listitem open="0" type="832" id="ent_products">
+      <listitem open="0" type="833" id="ent_products_a4"/>
+      <listitem open="0" type="833" id="ent_products_a3"/>
+      <listitem open="0" type="833" id="ent_products_a5"/>
+      <listitem open="0" type="833" id="ent_products_a2"/>
+      <listitem open="0" type="833" id="ent_products_a1"/>
+     </listitem>
+     <listitem open="0" type="832" id="ent_users">
+      <listitem open="0" type="833" id="ent_users_a2"/>
+      <listitem open="0" type="833" id="ent_users_a3"/>
+      <listitem open="0" type="833" id="ent_users_a4"/>
+      <listitem open="0" type="833" id="ent_users_a5"/>
+      <listitem open="0" type="833" id="ent_users_a1"/>
+     </listitem>
+    </listitem>
+    <listitem open="0" type="801" id="Logical_View">
+     <listitem open="0" type="830" id="Datatypes">
+      <listitem open="0" type="829" id="UPtGFAiO57mx"/>
+      <listitem open="0" type="829" id="kd5ASEmkRj7N"/>
+      <listitem open="0" type="829" id="jTt82QMTmCIg"/>
+      <listitem open="0" type="829" id="PZOiQwlTWbJF"/>
+      <listitem open="0" type="829" id="euMpI5vPpRow"/>
+      <listitem open="0" type="829" id="x7pVyiVZQAmO"/>
+      <listitem open="0" type="829" id="GAavynt1YOF0"/>
+      <listitem open="0" type="829" id="I3Knjw3ggErU"/>
+      <listitem open="0" type="829" id="ierCihHTolzk"/>
+      <listitem open="0" type="829" id="Ry2HJbXDDKRs"/>
+      <listitem open="0" type="829" id="ZCBceSZHQnzw"/>
+      <listitem open="0" type="829" id="CMwE8cQDdR9i"/>
+     </listitem>
+    </listitem>
+    <listitem open="1" type="802" id="Use_Case_View"/>
+   </listitem>
+  </listview>
+  <codegeneration>
+   <codegenerator language="C++"/>
+  </codegeneration>
+ </XMI.extensions>
+</XMI>

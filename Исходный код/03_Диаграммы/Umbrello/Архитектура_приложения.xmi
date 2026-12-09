@@ -1,0 +1,260 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<XMI verified="false" xmi.version="1.2" timestamp="2026-12-07T13:36:00" xmlns:UML="http://schema.omg.org/spec/UML/1.3">
+ <XMI.header>
+  <XMI.documentation>
+   <XMI.exporter>umbrello uml modeller http://umbrello.kde.org</XMI.exporter>
+   <XMI.exporterVersion>1.6.10</XMI.exporterVersion>
+   <XMI.exporterEncoding>UnicodeUTF8</XMI.exporterEncoding>
+  </XMI.documentation>
+  <XMI.metamodel xmi.version="1.3" href="UML.xml" xmi.name="UML"/>
+ </XMI.header>
+ <XMI.content>
+  <UML:Model isSpecification="false" isAbstract="false" isLeaf="false" xmi.id="m1" isRoot="false" name="UML Model">
+   <UML:Namespace.ownedElement>
+    <UML:Stereotype visibility="public" isSpecification="false" namespace="m1" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="folder" name="folder"/>
+    <UML:Stereotype visibility="public" isSpecification="false" namespace="m1" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="datatype" name="datatype"/>
+    <UML:Model stereotype="folder" visibility="public" isSpecification="false" namespace="m1" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="Logical_View" name="Logical View">
+     <UML:Namespace.ownedElement>
+      <UML:Package stereotype="folder" visibility="public" isSpecification="false" namespace="Logical_View" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="Datatypes" name="Datatypes">
+       <UML:Namespace.ownedElement>
+        <UML:DataType stereotype="datatype" visibility="public" isSpecification="false" namespace="Datatypes" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="3jH93YIT3oSV" name="int"/>
+        <UML:DataType stereotype="datatype" visibility="public" isSpecification="false" namespace="Datatypes" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="yemiTMN3buTq" name="char"/>
+        <UML:DataType stereotype="datatype" visibility="public" isSpecification="false" namespace="Datatypes" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="bNnJiRSz5dM0" name="bool"/>
+        <UML:DataType stereotype="datatype" visibility="public" isSpecification="false" namespace="Datatypes" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="S8wwEDn5XaK5" name="float"/>
+        <UML:DataType stereotype="datatype" visibility="public" isSpecification="false" namespace="Datatypes" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="bEL6kuew0X8s" name="double"/>
+        <UML:DataType stereotype="datatype" visibility="public" isSpecification="false" namespace="Datatypes" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="BwDC3Tk2c9lz" name="short"/>
+        <UML:DataType stereotype="datatype" visibility="public" isSpecification="false" namespace="Datatypes" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="zGDljqeumSlU" name="long"/>
+        <UML:DataType stereotype="datatype" visibility="public" isSpecification="false" namespace="Datatypes" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="xNhVyMrCdrRT" name="unsigned int"/>
+        <UML:DataType stereotype="datatype" visibility="public" isSpecification="false" namespace="Datatypes" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="Z5asHUeZQ9LI" name="unsigned short"/>
+        <UML:DataType stereotype="datatype" visibility="public" isSpecification="false" namespace="Datatypes" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="MYCdlAJCM9A4" name="unsigned long"/>
+        <UML:DataType stereotype="datatype" visibility="public" isSpecification="false" namespace="Datatypes" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="datgTwwTBv8O" name="string"/>
+       </UML:Namespace.ownedElement>
+      </UML:Package>
+     </UML:Namespace.ownedElement>
+    </UML:Model>
+    <UML:Model stereotype="folder" visibility="public" isSpecification="false" namespace="m1" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="Use_Case_View" name="Use Case View">
+     <UML:Namespace.ownedElement/>
+    </UML:Model>
+    <UML:Model stereotype="folder" visibility="public" isSpecification="false" namespace="m1" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="Component_View" name="Component View">
+     <UML:Namespace.ownedElement>
+      <UML:Package visibility="public" isSpecification="false" namespace="Component_View" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="pkg_client" name="WPF-клиент MebelCeh.exe">
+       <UML:Namespace.ownedElement>
+        <UML:Package visibility="public" isSpecification="false" namespace="pkg_client" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="pkg_ui" name="UI (представление)">
+         <UML:Namespace.ownedElement>
+          <UML:Component visibility="public" isSpecification="false" namespace="pkg_ui" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="cmp_login" name="LoginWindow" executable="0"/>
+          <UML:Component visibility="public" isSpecification="false" namespace="pkg_ui" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="cmp_main" name="MainWindow (меню + контент)" executable="0"/>
+          <UML:Component visibility="public" isSpecification="false" namespace="pkg_ui" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="cmp_pages" name="Страницы: Dashboard, Orders, Clients, Products, Materials, Reports, Users" executable="0"/>
+          <UML:Component visibility="public" isSpecification="false" namespace="pkg_ui" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="cmp_dialogs" name="Диалоги: OrderEdit, Payment, ClientEdit, Movement" executable="0"/>
+         </UML:Namespace.ownedElement>
+        </UML:Package>
+        <UML:Package visibility="public" isSpecification="false" namespace="pkg_client" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="pkg_services" name="Сервисы">
+         <UML:Namespace.ownedElement>
+          <UML:Component visibility="public" isSpecification="false" namespace="pkg_services" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="cmp_session" name="Session (текущий пользователь, роль, права)" executable="0"/>
+          <UML:Component visibility="public" isSpecification="false" namespace="pkg_services" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="cmp_pwd" name="PasswordHasher (crypt / gen_salt)" executable="0"/>
+          <UML:Component visibility="public" isSpecification="false" namespace="pkg_services" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="cmp_cfg" name="DbSettings (строка подключения)" executable="0"/>
+         </UML:Namespace.ownedElement>
+        </UML:Package>
+        <UML:Package visibility="public" isSpecification="false" namespace="pkg_client" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="pkg_data" name="Доступ к данным">
+         <UML:Namespace.ownedElement>
+          <UML:Component visibility="public" isSpecification="false" namespace="pkg_data" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="cmp_db" name="AppDbContext (EF Core)" executable="0"/>
+          <UML:Component visibility="public" isSpecification="false" namespace="pkg_data" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="cmp_models" name="Модели (сущности + keyless views)" executable="0"/>
+         </UML:Namespace.ownedElement>
+        </UML:Package>
+       </UML:Namespace.ownedElement>
+      </UML:Package>
+      <UML:Package visibility="public" isSpecification="false" namespace="Component_View" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="pkg_pg" name="PostgreSQL 16 (Docker-контейнер)">
+       <UML:Namespace.ownedElement>
+        <UML:Component visibility="public" isSpecification="false" namespace="pkg_pg" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="cmp_tables" name="Таблицы (16 шт.)" executable="0"/>
+        <UML:Component visibility="public" isSpecification="false" namespace="pkg_pg" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="cmp_views" name="Представления (7 шт.)" executable="0"/>
+        <UML:Component visibility="public" isSpecification="false" namespace="pkg_pg" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="cmp_triggers" name="Триггеры (остатки, история)" executable="0"/>
+       </UML:Namespace.ownedElement>
+      </UML:Package>
+      <UML:Dependency visibility="public" isSpecification="false" namespace="Component_View" supplier="cmp_pwd" xmi.id="dep_login_pwd" client="cmp_login" name="проверить пароль"/>
+      <UML:Dependency visibility="public" isSpecification="false" namespace="Component_View" supplier="cmp_session" xmi.id="dep_login_session" client="cmp_login" name="сохранить пользователя"/>
+      <UML:Dependency visibility="public" isSpecification="false" namespace="Component_View" supplier="cmp_session" xmi.id="dep_main_session" client="cmp_main" name="ФИО, роль"/>
+      <UML:Dependency visibility="public" isSpecification="false" namespace="Component_View" supplier="cmp_pages" xmi.id="dep_main_pages" client="cmp_main" name=""/>
+      <UML:Dependency visibility="public" isSpecification="false" namespace="Component_View" supplier="cmp_dialogs" xmi.id="dep_pages_dialogs" client="cmp_pages" name=""/>
+      <UML:Dependency visibility="public" isSpecification="false" namespace="Component_View" supplier="cmp_db" xmi.id="dep_pages_db" client="cmp_pages" name="LINQ / SaveChanges"/>
+      <UML:Dependency visibility="public" isSpecification="false" namespace="Component_View" supplier="cmp_db" xmi.id="dep_dialogs_db" client="cmp_dialogs" name=""/>
+      <UML:Dependency visibility="public" isSpecification="false" namespace="Component_View" supplier="cmp_models" xmi.id="dep_db_models" client="cmp_db" name="маппинг"/>
+      <UML:Dependency visibility="public" isSpecification="false" namespace="Component_View" supplier="cmp_tables" xmi.id="dep_db_tables" client="cmp_db" name="Npgsql"/>
+      <UML:Dependency visibility="public" isSpecification="false" namespace="Component_View" supplier="cmp_views" xmi.id="dep_db_views" client="cmp_db" name="SELECT"/>
+      <UML:Dependency visibility="public" isSpecification="false" namespace="Component_View" supplier="cmp_tables" xmi.id="dep_triggers_tables" client="cmp_triggers" name="автоматически"/>
+      <UML:Dependency visibility="public" isSpecification="false" namespace="Component_View" supplier="cmp_tables" xmi.id="dep_views_tables" client="cmp_views" name="читают"/>
+      <UML:Component visibility="public" isSpecification="false" namespace="Component_View" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="mDCeMk2fegM8" name="new_component" executable="0"/>
+     </UML:Namespace.ownedElement>
+     <XMI.extension xmi.extender="umbrello">
+      <diagrams>
+       <diagram showopsig="1" linecolor="#7a5230" snapx="25" showattribassocs="1" snapy="25" linewidth="1" showattsig="1" textcolor="#000000" isopen="1" showpackage="1" showpubliconly="0" showstereotype="0" name="Архитектура ИС «Мебельный цех»" font="Sans Serif,9,-1,0,50,0,0,0,0,0" canvasheight="870" canvaswidth="1640" localid="-1" snapcsgrid="0" showgrid="1" showops="1" griddotcolor="#d3d3d3" backgroundcolor="#ffffff" usefillcolor="1" fillcolor="#fff8e7" zoom="75,61436672967865" xmi.id="dgm_arch" documentation="Двухзвенная архитектура: WPF-клиент + PostgreSQL" showscope="1" snapgrid="1" showatts="1" type="7">
+        <widgets>
+         <packagewidget width="172" x="150" usesdiagramusefillcolor="0" y="-150" usesdiagramfillcolor="0" isinstance="0" localid="eA6GNtFfFByw" fillcolor="#fff8e7" height="40" linecolor="#7a5230" xmi.id="pkg_client" textcolor="#000000" usefillcolor="1" linewidth="1" font="Sans Serif,9,-1,5,50,0,0,0,0,0"/>
+         <packagewidget width="129" x="0" usesdiagramusefillcolor="0" y="-150" usesdiagramfillcolor="0" isinstance="0" localid="ePLBx0UDnLX2" fillcolor="#fff8e7" height="40" linecolor="#7a5230" xmi.id="pkg_ui" textcolor="#000000" usefillcolor="1" linewidth="1" font="Sans Serif,9,-1,5,50,0,0,0,0,0"/>
+         <packagewidget width="70" x="375" usesdiagramusefillcolor="0" y="-150" usesdiagramfillcolor="0" isinstance="0" localid="YUkY6npyrrQV" fillcolor="#fff8e7" height="40" linecolor="#7a5230" xmi.id="pkg_services" textcolor="#000000" usefillcolor="1" linewidth="1" font="Sans Serif,9,-1,5,50,0,0,0,0,0"/>
+         <packagewidget width="118" x="475" usesdiagramusefillcolor="0" y="-150" usesdiagramfillcolor="0" isinstance="0" localid="iN4JG6NxKbFv" fillcolor="#fff8e7" height="40" linecolor="#7a5230" xmi.id="pkg_data" textcolor="#000000" usefillcolor="1" linewidth="1" font="Sans Serif,9,-1,5,50,0,0,0,0,0"/>
+         <packagewidget width="462" x="1000" usesdiagramusefillcolor="0" y="25" usesdiagramfillcolor="0" isinstance="0" localid="Q6yUY210PcGM" fillcolor="#e8f0e3" height="429" linecolor="#4f6b3a" xmi.id="pkg_pg" textcolor="#000000" usefillcolor="1" linewidth="1" font="Sans Serif,9,-1,5,50,0,0,0,0,0"/>
+         <componentwidget width="150" x="-50" usesdiagramusefillcolor="0" y="25" usesdiagramfillcolor="0" isinstance="0" localid="2MV3Kc6za9yW" fillcolor="#fff8e7" height="60" linecolor="#7a5230" xmi.id="cmp_login" textcolor="#000000" usefillcolor="1" linewidth="1" font="Sans Serif,9,-1,5,50,0,0,0,0,0"/>
+         <componentwidget width="248" x="150" usesdiagramusefillcolor="0" y="25" usesdiagramfillcolor="0" isinstance="0" localid="qpoyuTqAFfOG" fillcolor="#fff8e7" height="60" linecolor="#7a5230" xmi.id="cmp_main" textcolor="#000000" usefillcolor="1" linewidth="1" font="Sans Serif,9,-1,5,50,0,0,0,0,0"/>
+         <componentwidget width="498" x="450" usesdiagramusefillcolor="0" y="25" usesdiagramfillcolor="0" isinstance="0" localid="rUvTCTSJGWXf" fillcolor="#fff8e7" height="60" linecolor="#7a5230" xmi.id="cmp_pages" textcolor="#000000" usefillcolor="1" linewidth="1" font="Sans Serif,9,-1,5,50,0,0,0,0,0"/>
+         <componentwidget width="359" x="450" usesdiagramusefillcolor="0" y="125" usesdiagramfillcolor="0" isinstance="0" localid="TYSHKFt375Jw" fillcolor="#fff8e7" height="60" linecolor="#7a5230" xmi.id="cmp_dialogs" textcolor="#000000" usefillcolor="1" linewidth="1" font="Sans Serif,9,-1,5,50,0,0,0,0,0"/>
+         <componentwidget width="342" x="-50" usesdiagramusefillcolor="0" y="175" usesdiagramfillcolor="0" isinstance="0" localid="a3qPzc8UuDOH" fillcolor="#fff8e7" height="60" linecolor="#7a5230" xmi.id="cmp_session" textcolor="#000000" usefillcolor="1" linewidth="1" font="Sans Serif,9,-1,5,50,0,0,0,0,0"/>
+         <componentwidget width="259" x="-50" usesdiagramusefillcolor="0" y="275" usesdiagramfillcolor="0" isinstance="0" localid="5ney6v41Ytwk" fillcolor="#fff8e7" height="60" linecolor="#7a5230" xmi.id="cmp_pwd" textcolor="#000000" usefillcolor="1" linewidth="1" font="Sans Serif,9,-1,5,50,0,0,0,0,0"/>
+         <componentwidget width="263" x="300" usesdiagramusefillcolor="0" y="350" usesdiagramfillcolor="0" isinstance="0" localid="W9bJBAz7J9kC" fillcolor="#fff8e7" height="60" linecolor="#7a5230" xmi.id="cmp_cfg" textcolor="#000000" usefillcolor="1" linewidth="1" font="Sans Serif,9,-1,5,50,0,0,0,0,0"/>
+         <componentwidget width="220" x="-50" usesdiagramusefillcolor="0" y="350" usesdiagramfillcolor="0" isinstance="0" localid="f2gRd5pHbzjE" fillcolor="#fff8e7" height="60" linecolor="#7a5230" xmi.id="cmp_db" textcolor="#000000" usefillcolor="1" linewidth="1" font="Sans Serif,9,-1,5,50,0,0,0,0,0"/>
+         <componentwidget width="277" x="-50" usesdiagramusefillcolor="0" y="450" usesdiagramfillcolor="0" isinstance="0" localid="59Yyn12zvC98" fillcolor="#fff8e7" height="60" linecolor="#7a5230" xmi.id="cmp_models" textcolor="#000000" usefillcolor="1" linewidth="1" font="Sans Serif,9,-1,5,50,0,0,0,0,0"/>
+         <componentwidget width="400" x="1000" usesdiagramusefillcolor="0" y="75" usesdiagramfillcolor="0" isinstance="0" localid="7Z6UCZS4m645" fillcolor="#e8f0e3" height="60" linecolor="#4f6b3a" xmi.id="cmp_tables" textcolor="#000000" usefillcolor="1" linewidth="1" font="Sans Serif,9,-1,5,50,0,0,0,0,0"/>
+         <componentwidget width="400" x="1000" usesdiagramusefillcolor="0" y="125" usesdiagramfillcolor="0" isinstance="0" localid="9xxrmclEu8jm" fillcolor="#e8f0e3" height="60" linecolor="#4f6b3a" xmi.id="cmp_views" textcolor="#000000" usefillcolor="1" linewidth="1" font="Sans Serif,9,-1,5,50,0,0,0,0,0"/>
+         <componentwidget width="400" x="1000" usesdiagramusefillcolor="0" y="200" usesdiagramfillcolor="0" isinstance="0" localid="SxoRybUsuvOK" fillcolor="#e8f0e3" height="60" linecolor="#4f6b3a" xmi.id="cmp_triggers" textcolor="#000000" usefillcolor="1" linewidth="1" font="Sans Serif,9,-1,5,50,0,0,0,0,0"/>
+         <notewidget width="290" x="300" noteType="0" usesdiagramusefillcolor="0" y="425" usesdiagramfillcolor="0" isinstance="0" localid="3wccj7NDlvPM" fillcolor="#fff4d6" height="100" linecolor="#c9a227" xmi.id="note_db" textcolor="#000000" usefillcolor="1" linewidth="1" font="Sans Serif,9,-1,0,50,0,0,0,0,0" text="Один DbContext на операцию:&#xa;using var db = new AppDbContext();&#xa;Для списков — AsNoTracking()."/>
+         <notewidget width="440" x="1000" noteType="0" usesdiagramusefillcolor="0" y="300" usesdiagramfillcolor="0" isinstance="0" localid="dKmr2ijleoRE" fillcolor="#fff4d6" height="90" linecolor="#c9a227" xmi.id="note_triggers" textcolor="#000000" usefillcolor="1" linewidth="1" font="Sans Serif,9,-1,0,50,0,0,0,0,0" text="Остаток материала и история статусов&#xa;поддерживаются БД, а не кодом клиента."/>
+        </widgets>
+        <messages/>
+        <associations>
+         <assocwidget indexa="1" indexb="1" usesdiagramusefillcolor="0" widgetaid="cmp_login" usesdiagramfillcolor="0" fillcolor="#000000" linecolor="#7a5230" seqnum="" totalcounta="2" xmi.id="dep_login_pwd" widgetbid="cmp_pwd" totalcountb="2" type="502" textcolor="#000000" usefillcolor="0" linewidth="1" font="Sans Serif,9,-1,0,50,0,0,0,0,0">
+          <linepath layout="Polyline">
+           <startpoint startx="100" starty="85"/>
+           <endpoint endx="100" endy="275"/>
+          </linepath>
+          <floatingtext linecolor="none" usesdiagramfillcolor="1" linewidth="none" textcolor="#000000" usesdiagramusefillcolor="1" x="100" y="189" text="проверить пароль" font="Sans Serif,9,-1,5,50,0,0,0,0,0" localid="rWNS0wk8vHlN" pretext="" role="703" width="113" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="ft_dep1" height="19"/>
+         </assocwidget>
+         <assocwidget indexa="1" indexb="1" usesdiagramusefillcolor="0" widgetaid="cmp_login" usesdiagramfillcolor="0" fillcolor="#000000" linecolor="#7a5230" seqnum="" totalcounta="2" xmi.id="dep_login_session" widgetbid="cmp_session" totalcountb="2" type="502" textcolor="#000000" usefillcolor="0" linewidth="1" font="Sans Serif,9,-1,0,50,0,0,0,0,0">
+          <linepath layout="Polyline">
+           <startpoint startx="100" starty="85"/>
+           <endpoint endx="100" endy="175"/>
+          </linepath>
+          <floatingtext linecolor="none" usesdiagramfillcolor="1" linewidth="none" textcolor="#000000" usesdiagramusefillcolor="1" x="100" y="141" text="сохранить пользователя" font="Sans Serif,9,-1,5,50,0,0,0,0,0" localid="w7qqUc4hZSvn" pretext="" role="703" width="149" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="ft_dep2" height="19"/>
+         </assocwidget>
+         <assocwidget indexa="1" indexb="1" usesdiagramusefillcolor="0" widgetaid="cmp_main" usesdiagramfillcolor="0" fillcolor="#000000" linecolor="#7a5230" seqnum="" totalcounta="2" xmi.id="dep_main_session" widgetbid="cmp_session" totalcountb="2" type="502" textcolor="#000000" usefillcolor="0" linewidth="1" font="Sans Serif,9,-1,0,50,0,0,0,0,0">
+          <linepath layout="Polyline">
+           <startpoint startx="220" starty="85"/>
+           <endpoint endx="220" endy="175"/>
+          </linepath>
+          <floatingtext linecolor="none" usesdiagramfillcolor="1" linewidth="none" textcolor="#000000" usesdiagramusefillcolor="1" x="225" y="141" text="ФИО, роль" font="Sans Serif,9,-1,5,50,0,0,0,0,0" localid="3AyoWQAlQSqG" pretext="" role="703" width="69" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="ft_dep3" height="19"/>
+         </assocwidget>
+         <assocwidget indexa="1" indexb="1" usesdiagramusefillcolor="0" widgetaid="cmp_main" usesdiagramfillcolor="0" fillcolor="#000000" linecolor="#7a5230" seqnum="" totalcounta="2" xmi.id="dep_main_pages" widgetbid="cmp_pages" totalcountb="2" type="502" textcolor="#000000" usefillcolor="0" linewidth="1" font="Sans Serif,9,-1,0,50,0,0,0,0,0">
+          <linepath layout="Polyline">
+           <startpoint startx="398" starty="60"/>
+           <endpoint endx="450" endy="60"/>
+          </linepath>
+         </assocwidget>
+         <assocwidget indexa="1" indexb="1" usesdiagramusefillcolor="0" widgetaid="cmp_pages" usesdiagramfillcolor="0" fillcolor="#000000" linecolor="#7a5230" seqnum="" totalcounta="2" xmi.id="dep_pages_dialogs" widgetbid="cmp_dialogs" totalcountb="2" type="502" textcolor="#000000" usefillcolor="0" linewidth="1" font="Sans Serif,9,-1,0,50,0,0,0,0,0">
+          <linepath layout="Polyline">
+           <startpoint startx="523" starty="85"/>
+           <endpoint endx="523" endy="125"/>
+          </linepath>
+         </assocwidget>
+         <assocwidget indexa="1" indexb="1" usesdiagramusefillcolor="0" widgetaid="cmp_pages" usesdiagramfillcolor="0" fillcolor="#000000" linecolor="#7a5230" seqnum="" totalcounta="2" xmi.id="dep_pages_db" widgetbid="cmp_db" totalcountb="2" type="502" textcolor="#000000" usefillcolor="0" linewidth="1" font="Sans Serif,9,-1,0,50,0,0,0,0,0">
+          <linepath layout="Polyline">
+           <startpoint startx="450" starty="85"/>
+           <endpoint endx="170" endy="350"/>
+          </linepath>
+          <floatingtext linecolor="none" usesdiagramfillcolor="1" linewidth="none" textcolor="#000000" usesdiagramusefillcolor="1" x="310" y="215" text="LINQ / SaveChanges" font="Sans Serif,9,-1,5,50,0,0,0,0,0" localid="qY6lX2jTDhjn" pretext="" role="703" width="123" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="ft_dep6" height="19"/>
+         </assocwidget>
+         <assocwidget indexa="1" indexb="1" usesdiagramusefillcolor="0" widgetaid="cmp_dialogs" usesdiagramfillcolor="0" fillcolor="#000000" linecolor="#7a5230" seqnum="" totalcounta="2" xmi.id="dep_dialogs_db" widgetbid="cmp_db" totalcountb="2" type="502" textcolor="#000000" usefillcolor="0" linewidth="1" font="Sans Serif,9,-1,0,50,0,0,0,0,0">
+          <linepath layout="Polyline">
+           <startpoint startx="450" starty="185"/>
+           <endpoint endx="170" endy="350"/>
+          </linepath>
+         </assocwidget>
+         <assocwidget indexa="1" indexb="1" usesdiagramusefillcolor="0" widgetaid="cmp_db" usesdiagramfillcolor="0" fillcolor="#000000" linecolor="#7a5230" seqnum="" totalcounta="2" xmi.id="dep_db_models" widgetbid="cmp_models" totalcountb="2" type="502" textcolor="#000000" usefillcolor="0" linewidth="1" font="Sans Serif,9,-1,0,50,0,0,0,0,0">
+          <linepath layout="Polyline">
+           <startpoint startx="170" starty="410"/>
+           <endpoint endx="170" endy="450"/>
+          </linepath>
+          <floatingtext linecolor="none" usesdiagramfillcolor="1" linewidth="none" textcolor="#000000" usesdiagramusefillcolor="1" x="175" y="419" text="маппинг" font="Sans Serif,9,-1,5,50,0,0,0,0,0" localid="2VfnyVxxpYBi" pretext="" role="703" width="56" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="ft_dep8" height="19"/>
+         </assocwidget>
+         <assocwidget indexa="1" indexb="1" usesdiagramusefillcolor="0" widgetaid="cmp_db" usesdiagramfillcolor="0" fillcolor="#000000" linecolor="#7a5230" seqnum="" totalcounta="2" xmi.id="dep_db_tables" widgetbid="cmp_tables" totalcountb="2" type="502" textcolor="#000000" usefillcolor="0" linewidth="1" font="Sans Serif,9,-1,0,50,0,0,0,0,0">
+          <linepath layout="Polyline">
+           <startpoint startx="170" starty="350"/>
+           <endpoint endx="1000" endy="135"/>
+          </linepath>
+          <floatingtext linecolor="none" usesdiagramfillcolor="1" linewidth="none" textcolor="#000000" usesdiagramusefillcolor="1" x="582" y="251" text="Npgsql" font="Sans Serif,9,-1,5,50,0,0,0,0,0" localid="7EHEmpnDlFUi" pretext="" role="703" width="48" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="ft_dep9" height="19"/>
+         </assocwidget>
+         <assocwidget indexa="1" indexb="1" usesdiagramusefillcolor="0" widgetaid="cmp_db" usesdiagramfillcolor="0" fillcolor="#000000" linecolor="#7a5230" seqnum="" totalcounta="2" xmi.id="dep_db_views" widgetbid="cmp_views" totalcountb="2" type="502" textcolor="#000000" usefillcolor="0" linewidth="1" font="Sans Serif,9,-1,0,50,0,0,0,0,0">
+          <linepath layout="Polyline">
+           <startpoint startx="170" starty="350"/>
+           <endpoint endx="1000" endy="185"/>
+          </linepath>
+          <floatingtext linecolor="none" usesdiagramfillcolor="1" linewidth="none" textcolor="#000000" usesdiagramusefillcolor="1" x="588" y="276" text="SELECT" font="Sans Serif,9,-1,5,50,0,0,0,0,0" localid="p2C2Kbu7LOlZ" pretext="" role="703" width="55" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="ft_dep10" height="19"/>
+         </assocwidget>
+         <assocwidget indexa="1" indexb="1" usesdiagramusefillcolor="0" widgetaid="cmp_triggers" usesdiagramfillcolor="0" fillcolor="#000000" linecolor="#4f6b3a" seqnum="" totalcounta="2" xmi.id="dep_triggers_tables" widgetbid="cmp_tables" totalcountb="2" type="502" textcolor="#000000" usefillcolor="0" linewidth="1" font="Sans Serif,9,-1,0,50,0,0,0,0,0">
+          <linepath layout="Polyline">
+           <startpoint startx="1100" starty="200"/>
+           <endpoint endx="1100" endy="135"/>
+          </linepath>
+          <floatingtext linecolor="none" usesdiagramfillcolor="1" linewidth="none" textcolor="#000000" usesdiagramusefillcolor="1" x="1110" y="161" text="автоматически" font="Sans Serif,9,-1,5,50,0,0,0,0,0" localid="D2A2OQzPvoCa" pretext="" role="703" width="93" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="ft_dep11" height="19"/>
+         </assocwidget>
+         <assocwidget indexa="1" indexb="1" usesdiagramusefillcolor="0" widgetaid="cmp_views" usesdiagramfillcolor="0" fillcolor="#000000" linecolor="#4f6b3a" seqnum="" totalcounta="2" xmi.id="dep_views_tables" widgetbid="cmp_tables" totalcountb="2" type="502" textcolor="#000000" usefillcolor="0" linewidth="1" font="Sans Serif,9,-1,0,50,0,0,0,0,0">
+          <linepath layout="Polyline">
+           <startpoint startx="1100" starty="129"/>
+           <endpoint endx="1100" endy="129"/>
+          </linepath>
+          <floatingtext linecolor="none" usesdiagramfillcolor="1" linewidth="none" textcolor="#000000" usesdiagramusefillcolor="1" x="1100" y="125" text="читают" font="Sans Serif,9,-1,5,50,0,0,0,0,0" localid="gP0G5lzsRT9A" pretext="" role="703" width="47" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="ft_dep12" height="19"/>
+         </assocwidget>
+        </associations>
+       </diagram>
+      </diagrams>
+     </XMI.extension>
+    </UML:Model>
+    <UML:Model stereotype="folder" visibility="public" isSpecification="false" namespace="m1" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="Deployment_View" name="Deployment View">
+     <UML:Namespace.ownedElement/>
+    </UML:Model>
+    <UML:Model stereotype="folder" visibility="public" isSpecification="false" namespace="m1" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="Entity_Relationship_Model" name="Entity Relationship Model">
+     <UML:Namespace.ownedElement/>
+    </UML:Model>
+   </UML:Namespace.ownedElement>
+  </UML:Model>
+ </XMI.content>
+ <XMI.extensions xmi.extender="umbrello">
+  <docsettings viewid="dgm_arch" uniqueid="n3EXx964izNM" documentation=""/>
+  <listview>
+   <listitem open="1" type="800" id="Views">
+    <listitem open="1" type="821" id="Component_View">
+     <listitem open="1" type="822" id="mDCeMk2fegM8"/>
+     <listitem open="1" type="818" id="pkg_pg">
+      <listitem open="0" type="822" id="cmp_views"/>
+      <listitem open="0" type="822" id="cmp_tables"/>
+      <listitem open="0" type="822" id="cmp_triggers"/>
+     </listitem>
+     <listitem open="1" type="818" id="pkg_client">
+      <listitem open="1" type="818" id="pkg_ui">
+       <listitem open="0" type="822" id="cmp_login"/>
+       <listitem open="0" type="822" id="cmp_main"/>
+       <listitem open="0" type="822" id="cmp_dialogs"/>
+       <listitem open="0" type="822" id="cmp_pages"/>
+      </listitem>
+      <listitem open="1" type="818" id="pkg_data">
+       <listitem open="0" type="822" id="cmp_db"/>
+       <listitem open="0" type="822" id="cmp_models"/>
+      </listitem>
+      <listitem open="1" type="818" id="pkg_services">
+       <listitem open="0" type="822" id="cmp_cfg"/>
+       <listitem open="0" type="822" id="cmp_pwd"/>
+       <listitem open="0" type="822" id="cmp_session"/>
+      </listitem>
+     </listitem>
+    </listitem>
+    <listitem open="1" type="827" id="Deployment_View"/>
+    <listitem open="1" type="836" id="Entity_Relationship_Model"/>
+    <listitem open="1" type="801" id="Logical_View">
+     <listitem open="0" type="830" id="Datatypes">
+      <listitem open="0" type="829" id="bNnJiRSz5dM0"/>
+      <listitem open="0" type="829" id="yemiTMN3buTq"/>
+      <listitem open="0" type="829" id="bEL6kuew0X8s"/>
+      <listitem open="0" type="829" id="S8wwEDn5XaK5"/>
+      <listitem open="0" type="829" id="3jH93YIT3oSV"/>
+      <listitem open="0" type="829" id="zGDljqeumSlU"/>
+      <listitem open="0" type="829" id="BwDC3Tk2c9lz"/>
+      <listitem open="0" type="829" id="datgTwwTBv8O"/>
+      <listitem open="0" type="829" id="xNhVyMrCdrRT"/>
+      <listitem open="0" type="829" id="MYCdlAJCM9A4"/>
+      <listitem open="0" type="829" id="Z5asHUeZQ9LI"/>
+     </listitem>
+    </listitem>
+    <listitem open="1" type="802" id="Use_Case_View"/>
+   </listitem>
+  </listview>
+  <codegeneration>
+   <codegenerator language="C++"/>
+  </codegeneration>
+ </XMI.extensions>
+</XMI>
